@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "run_id": "describe_20261103T182652_448081Z_3713c3da",
+  "checks": [
+    "Accepted counts, membership, design cells, input hashes, full/adult identity and original files",
+    "Every frequency, percentage denominator, PHQ zero/support and empirical CDF independently recounted",
+    "All 29 numeric summaries recalculated with statistics/f-sums/sorted interpolation; independent BMI sample",
+    "Every raw/weighted pair independently recalculated on exactly the same SEQN set",
+    "Group means/medians and weighted means independently recomputed; non-overlapping age/sex denominators",
+    "All histogram counts independently recounted; 5 distinct nonblank PNGs reopened at >=200 dpi"
+  ],
+  "pngs": [
+    {
+      "file": "01_phq9_distribution.png",
+      "width": 1980,
+      "height": 1276,
+      "dpi": 219.9894
+    },
+    {
+      "file": "02_duration_difference.png",
+      "width": 1980,
+      "height": 1276,
+      "dpi": 219.9894
+    },
+    {
+      "file": "03_midpoint_difference.png",
+      "width": 1980,
+      "height": 1276,
+      "dpi": 219.9894
+    },
+    {
+      "file": "04_phq9_age_groups.png",
+      "width": 1980,
+      "height": 1276,
+      "dpi": 219.9894
+    },
+    {
+      "file": "05_weighted_sex.png",
+      "width": 1980,
+      "height": 1276,
+      "dpi": 219.9894
+    }
+  ],
+  "part1_preservation": {
+    "status": "PASS",
+    "original_files_checked": 91,
+    "historical_reports_omitted": [],
+    "exception": "README.md original byte prefix retained; one appended section allowed"
+  },
+  "counts": {
+    "all_prepared": 11933,
+    "adult18": 8153,
+    "sample_main": 5340,
+    "sample_auxiliary_bmi_adult": 6235,
+    "sample_sensitivity_nonantipodal": 5338,
+    "sample_sensitivity_no_clock_extremes": 5325,
+    "sample_sensitivity_typical_sleep": 5323
+  }
+}

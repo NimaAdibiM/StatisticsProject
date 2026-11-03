@@ -1,0 +1,15 @@
+﻿شناسه,شرح,مدرک
+مشترک ۱,منشأ داده و گردآوری,reports/phase1.pdf §۲; reports/phase1/evidence/preparation/provenance.csv
+مشترک ۲,ساختار و واحد مشاهده,reports/phase1.pdf §۲; reports/phase1/evidence/preparation/structure.csv
+مشترک ۳,نمونه‌گیری و تعمیم,reports/phase1.pdf §۲ و §۹; reports/phase1/evidence/preparation/survey_design_summary.csv
+مشترک ۴,نوع و مقیاس متغیرها,PROJECT_CARD.md; reports/phase1/evidence/preparation/raw_variable_dictionary.csv
+مشترک ۵,ممیزی کیفیت,reports/phase1.pdf §۳; reports/phase1/evidence/preparation/checks.csv
+مشترک ۶,توزیع‌ها و فراوانی,reports/phase1.pdf §۵–۶; reports/phase1/evidence/descriptive/phq9_distribution.csv
+مشترک ۷,مرکز و پراکندگی,reports/phase1.pdf §۵; reports/phase1/evidence/descriptive/numeric_summary.csv
+مشترک ۸,چهار نمودار یا بیشتر,reports/phase1.pdf §۸; figures/phase1 (پنج PNG)
+مشترک ۹,مقایسه توصیفی,reports/phase1.pdf §۶; reports/phase1/evidence/descriptive/grouped_summary.csv
+مشترک ۱۰,نهایی‌سازی سؤال,PROJECT_CARD.md; reports/phase1.pdf §۹
+الف ۱,شناسایی فایل و اتصال,reports/phase1/evidence/preparation/joins.csv
+الف ۲,وزن و طرح پیمایش,reports/phase1.pdf §۲،۷; reports/phase1/evidence/preparation/survey_design_summary.csv
+الف ۳,خام و وزن‌دار,reports/phase1.pdf §۷; reports/phase1/evidence/descriptive/weighted_comparison.csv
+الف ۴,جامعه و جریان نمونه,reports/phase1.pdf §۴; reports/phase1/evidence/preparation/sample_flow.csv

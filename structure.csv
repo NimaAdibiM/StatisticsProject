@@ -1,0 +1,6 @@
+﻿file,rows,columns,unique_seqn,duplicate_id_excess,duplicate_id_rows,identical_row_excess,identical_rows_all,duplicate_payload_excess_excluding_identifier,doc_only_variables
+DEMO_L,11933,27,11933,0,0,0,0,50,
+SLQ_L,8501,7,8501,0,0,0,0,4954,
+DPQ_L,6337,11,6337,0,0,0,0,4422,
+OCQ_L,8501,6,8501,0,0,0,0,8102,OCQ200
+BMX_L,8860,22,8860,0,0,0,0,68,

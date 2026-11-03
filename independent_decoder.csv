@@ -1,0 +1,70 @@
+﻿file,variable,n,primary_zero,raw_zero,primary_missing,sas_missing_tags,pandas_zero,pandas_missing,pandas_exact_mismatches,pandas_at_real_zero,selected_reader
+DEMO_L,SEQN,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,SDDSRVYR,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDSTATR,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIAGENDR,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDAGEYR,11933,189,189,0,{},0,0,189,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDAGEMN,11933,17,17,11556,"{""."": 11556}",0,11556,17,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDRETH1,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDRETH3,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDEXMON,11933,0,0,3073,"{""."": 3073}",0,3073,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDEXAGM,11933,4,4,9146,"{""."": 9146}",0,9146,4,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMQMILIZ,11933,0,0,3632,"{""."": 3632}",0,3632,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDBORN4,11933,0,0,19,"{""."": 19}",0,19,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDYRUSR,11933,0,0,10058,"{""."": 10058}",0,10058,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDEDUC2,11933,0,0,4139,"{""."": 4139}",0,4139,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDMARTZ,11933,0,0,4141,"{""."": 4141}",0,4141,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,RIDEXPRG,11933,0,0,10430,"{""."": 10430}",0,10430,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHHSIZ,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHRGND,11933,0,0,7818,"{""."": 7818}",0,7818,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHRAGZ,11933,0,0,7809,"{""."": 7809}",0,7809,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHREDZ,11933,0,0,8187,"{""."": 8187}",0,8187,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHRMAZ,11933,0,0,7913,"{""."": 7913}",0,7913,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,DMDHSEDZ,11933,0,0,9806,"{""."": 9806}",0,9806,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,WTINT2YR,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,WTMEC2YR,11933,3073,3073,0,{},0,0,3073,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,SDMVSTRA,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,SDMVPSU,11933,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DEMO_L,INDFMPIR,11933,100,100,2041,"{""."": 2041}",0,2041,100,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+SLQ_L,SEQN,8501,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+SLQ_L,SLD012,8501,0,0,113,"{""."": 113}",0,113,0,[],pyreadstat; checked against independent TS-140 decoder
+SLQ_L,SLD013,8501,0,0,114,"{""."": 114}",0,114,0,[],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,SEQN,6337,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ010,6337,3703,3703,818,"{""."": 818}",0,818,3703,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ020,6337,3674,3674,819,"{""."": 819}",0,819,3674,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ030,6337,2772,2772,821,"{""."": 821}",0,821,2772,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ040,6337,2348,2348,823,"{""."": 823}",0,823,2348,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ050,6337,3710,3710,824,"{""."": 824}",0,824,3710,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ060,6337,3971,3971,827,"{""."": 827}",0,827,3971,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ070,6337,4036,4036,829,"{""."": 829}",0,829,4036,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ080,6337,4748,4748,829,"{""."": 829}",0,829,4748,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ090,6337,5207,5207,831,"{""."": 831}",0,831,5207,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+DPQ_L,DPQ100,6337,2573,2573,2170,"{""."": 2170}",0,2170,2573,[5.397605346934028e-79],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,SEQN,8501,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,OCD150,8501,0,0,16,"{""."": 16}",0,16,0,[],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,OCQ180,8501,0,0,4254,"{""."": 4254}",0,4254,0,[],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,OCQ210,8501,0,0,7060,"{""."": 7060}",0,7060,0,[],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,OCQ215,8501,0,0,3992,"{""."": 3992}",0,3992,0,[],pyreadstat; checked against independent TS-140 decoder
+OCQ_L,OCQ383,8501,0,0,4887,"{""."": 4887}",0,4887,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,SEQN,8860,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMDSTATS,8860,0,0,0,{},0,0,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXWT,8860,0,0,106,"{""."": 106}",0,106,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIWT,8860,0,0,8515,"{""."": 8515}",0,8515,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXRECUM,8860,0,0,8406,"{""."": 8406}",0,8406,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIRECUM,8860,0,0,8842,"{""."": 8842}",0,8842,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXHEAD,8860,0,0,8790,"{""."": 8790}",0,8790,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIHEAD,8860,0,0,8860,"{""."": 8860}",0,8860,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXHT,8860,0,0,361,"{""."": 361}",0,361,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIHT,8860,0,0,8726,"{""."": 8726}",0,8726,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXBMI,8860,0,0,389,"{""."": 389}",0,389,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMDBMIC,8860,0,0,6368,"{""."": 6368}",0,6368,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXLEG,8860,0,0,1525,"{""."": 1525}",0,1525,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMILEG,8860,0,0,8464,"{""."": 8464}",0,8464,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXARML,8860,0,0,292,"{""."": 292}",0,292,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIARML,8860,0,0,8660,"{""."": 8660}",0,8660,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXARMC,8860,0,0,298,"{""."": 298}",0,298,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIARMC,8860,0,0,8655,"{""."": 8655}",0,8655,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXWAIST,8860,0,0,670,"{""."": 670}",0,670,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIWAIST,8860,0,0,8513,"{""."": 8513}",0,8513,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMXHIP,8860,0,0,2084,"{""."": 2084}",0,2084,0,[],pyreadstat; checked against independent TS-140 decoder
+BMX_L,BMIHIP,8860,0,0,8499,"{""."": 8499}",0,8499,0,[],pyreadstat; checked against independent TS-140 decoder

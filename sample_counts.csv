@@ -1,0 +1,14 @@
+﻿sample,n,denominator,percent,status,note
+sample_main,5340,8153,65.49736293388936,PASS,nonexclusive flags; all base records remain
+sample_main_no_sleep8,5340,8153,65.49736293388936,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_no_sleep8_available,5343,8153,65.53415920520054,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_income,4703,8153,57.68428799215013,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_employment_known,5340,8153,65.49736293388936,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_employed,2971,8153,36.440574021832454,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_no_clock_extremes,5325,8153,65.3133815773335,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_nonantipodal,5338,8153,65.47283208634859,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_typical_sleep,5323,8153,65.28885072979271,PASS,nonexclusive flags; all base records remain
+sample_auxiliary_bmi_adult,6235,8153,76.47491720838956,PASS,nonexclusive flags; all base records remain
+sample_auxiliary_bmi_overlap_main,5293,8153,64.92088801668098,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_duration_available,5325,8153,65.3133815773335,PASS,nonexclusive flags; all base records remain
+sample_sensitivity_interval_available,5384,8153,66.03704157978657,PASS,nonexclusive flags; all base records remain

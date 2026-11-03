@@ -1,0 +1,6 @@
+﻿file,description,nominal_eligible_n,released_component_n,component_outside_nominal_scope_n,eligible_without_component_n,component_not_in_DEMO_n,observed_in_scope_n,note
+DEMO_L,All sampled screening respondents in the released DEMO file,11933,11933,0,0,0,11933,"Nominal eligibility is an upper bound, NOT guaranteed questionnaire completion or inclusion"
+SLQ_L,Nominal eligibility: ages >=16; interview completion may vary,8501,8501,0,0,0,8501,"Nominal eligibility is an upper bound, NOT guaranteed questionnaire completion or inclusion"
+DPQ_L,Public ages >=18 and MEC examined; ACASI additionally requires English/Spanish without proxy/interpreter,6337,6337,0,0,0,6337,"Nominal eligibility is an upper bound, NOT guaranteed questionnaire completion or inclusion"
+OCQ_L,Nominal eligibility: ages >=16; occupation question routing varies,8501,8501,0,0,0,8501,"Nominal eligibility is an upper bound, NOT guaranteed questionnaire completion or inclusion"
+BMX_L,MEC examined participants; individual measurements have age-specific eligibility,8860,8860,0,0,0,8860,"Nominal eligibility is an upper bound, NOT guaranteed questionnaire completion or inclusion"

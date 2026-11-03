@@ -1,0 +1,470 @@
+{
+  "tests_run": 115,
+  "passed": 115,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "status": "PASS",
+  "outcomes": [
+    {
+      "test": "test_phase1_describe.DomainTests.test_age_partition_boundaries",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_boolean_false_not_truthy_string",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_empty_groups_preserved_and_zero_denominator_missing",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_empty_summary_and_single_sd",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_frequency_support_and_missing",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_impossible_or_noninteger_age_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_invalid_phq_not_zero",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_midpoint_half_open_range",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_phq_zero_and_missing_distinct",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_quantiles_sd_hand_example",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_released_80_not_replaced_with_85",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_sex_codes_nominal",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_summary_infinity_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.DomainTests.test_unknown_category_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_changed_hash_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_invalid_png_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_new_python_files_have_no_comments_or_docstrings",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_run_id_traversal_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_run_overwrite_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_unique_run_ids",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_unsafe_paths_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.FileSafetyTests.test_windows_and_posix_paths",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_accepted_files_untouched",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_all_ages_exactly_one_group",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_antipodal_and_extreme_flags_retained",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_bmi_independent_of_main",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_main_no_implicit_extra_drop",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_phq_distribution_retains_zero_and_empty_27",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.RealPreparedTests.test_reference_counts",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_empty_pair",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_equal_weights",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_hand_calculated_mean",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_hand_calculated_proportion",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_infinite_value_excluded_not_zero",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_invalid_weights_and_missing_values_shared_mask",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_length_mismatch_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_scale_invariance",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_shared_ids_hash",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_weight_overflow_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe.WeightedTests.test_zero_denominator",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_age_half_open_partition_including_topcoded",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_category_unknown_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_circular_linear_mean_is_not_circular_mean",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_duplicate_category_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_empty_sample_has_undefined_percent",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_integer_phq_support_including_both_endpoints",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_missing_does_not_become_zero",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_nonfinite_observed_not_silently_dropped",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_only_missing_values_have_undefined_valid_percent",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_sample_standard_deviation_and_singleton",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCAdversarialTests.test_type7_quantiles_even_odd_and_ties",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_all_29_summary_rows_recomputed",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_all_phq_categories_and_empirical_cdf",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_all_sex_and_age_counts_percent",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_circular_and_topcode_caveats_are_recorded",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_group_count_and_unweighted_moments",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_bc_independent.BCIndependentRealTests.test_missingness_table_matches_real_sources",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_d03_d05_synthetic_group_missing_and_empty",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_d05_empty_singleton_and_all_missing",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e02_aligned_labeled_inputs_preserve_math",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e02_misaligned_ids_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e02_misaligned_values_weights_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e02_shared_complete_case_mask",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e04_three_person_unequal_weight_proportion",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e05_all_invalid_weights",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e05_overflow_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DEBoundaryTests.test_e06_equal_weights_scale_invariance_dominant_weight",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_d01_group_definitions_and_variables",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_d02_groups_partition_main_and_boundary",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_d03_group_n_valid_n_missing_individual",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_d04_all_group_statistics_recalculated_without_program_helpers",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_d06_e08_methods_limit_claims",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_e01_weights_valid_in_all_exported_rows",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_e03_e07_every_weighted_table_row_independently",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_e04_sex_proportions_exhaustive",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_de_independent.DERealDataTests.test_e07_group_means_reconcile_to_main",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_existing_zip_not_overwritten",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_failure_blocks_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_h02_h06_unverified_block_success_receipt",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_healthy_gate",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_input_mutation_blocks_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_known_environment_blockers_documented",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_manifest_tamper_blocks_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_missing_validation_blocks_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_preservation_accepts_only_append_to_readme",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_preservation_rejects_changed_old_code",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_review_omissions_explicit_and_limited",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_skipped_or_failed_or_zero_tests_block_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_stale_identity_blocks_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_unexpected_legacy_failure_blocks",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_windows_historical_skip_is_reported_not_falsely_passed",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_windows_receipt_cannot_claim_success_when_legacy_incomplete",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_windows_rejects_known_environment_blocker",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_windows_rejects_legacy_skip_or_partial_suite",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_windows_rejects_unexplained_skip_and_fabricated_h06",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_delivery.DeliveryNegativeTests.test_zero_legacy_tests_block_export",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f01_all_five_real_images_are_distinct_and_legible_size",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f02_phq9_zero_and_all_scores_recounted_independently",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f03_duration_bins_recounted_without_plotting_code",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f04_midpoint_bins_recounted_and_ties",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f05_boxplot_groups_match_csv_without_program_group_helpers",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f06_bad_inconsistent_weighted_denominators_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f06_sex_weighted_bars_match_real_people",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_f07_annotations_are_not_hardcoded_to_current_sample",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g01_eight_real_findings_and_zero_percent_match",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g01_narrative_score27_comes_from_current_table",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g02_outputs_have_explanations_not_just_filename_list",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g03_g04_scientific_limitations_and_noninferential",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g05_question_feasibility_and_card_preserved",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_fg_independent.FigureAndInterpretationTests.test_g06_every_14_requirements_mapped_and_completion_is_honest",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_one_click.OneClickTests.test_diagnostic_archive_is_not_success",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_one_click.OneClickTests.test_failed_run_replaces_old_zip_with_diagnostic",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_one_click.OneClickTests.test_missing_new_archive_is_rejected",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_one_click.OneClickTests.test_old_pointer_cannot_be_reused",
+      "outcome": "PASS"
+    },
+    {
+      "test": "test_phase1_describe_one_click.OneClickTests.test_path_escape_is_rejected",
+      "outcome": "PASS"
+    }
+  ]
+}

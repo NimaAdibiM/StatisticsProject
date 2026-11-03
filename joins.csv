@@ -1,0 +1,5 @@
+﻿file,role,base_n,component_n,matched,base_only,component_only,denominator_base,matched_percent_base,denominator_component,matched_percent_component,base_only_percent_base,component_only_percent_component,nominal_eligible_n,observed_in_nominal_scope_n,eligible_without_file,eligible_coverage_denominator,eligible_coverage_percent,eligible_without_file_percent,outside_file_scope,relation,rows_before,rows_after
+SLQ_L,main,11933,8501,8501,3432,0,11933,71.23942009553339,8501,100.0,28.760579904466606,0.0,8501,8501,0,8501,100.0,0.0,0,one-to-one on valid unique SEQN,11933,11933
+DPQ_L,main,11933,6337,6337,5596,0,11933,53.104835330595826,6337,100.0,46.895164669404174,0.0,6337,6337,0,6337,100.0,0.0,0,one-to-one on valid unique SEQN,11933,11933
+OCQ_L,auxiliary_only,11933,8501,8501,3432,0,11933,71.23942009553339,8501,100.0,28.760579904466606,0.0,8501,8501,0,8501,100.0,0.0,0,one-to-one on valid unique SEQN,11933,11933
+BMX_L,auxiliary_only,11933,8860,8860,3073,0,11933,74.24788401910668,8860,100.0,25.752115980893322,0.0,8860,8860,0,8860,100.0,0.0,0,one-to-one on valid unique SEQN,11933,11933

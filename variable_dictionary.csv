@@ -1,0 +1,9 @@
+﻿variable,unit,definition,source
+phq9,score,Nine valid items; 0-27; no clinical diagnosis,DPQ_L
+duration_diff_clock_h,hours,Free-day minus workday clock-derived main sleep period,SLQ_L
+midpoint_diff_signed_h,hours,"Shortest signed circular shift [-12,12); linear summaries depend on cut",SLQ_L
+midpoint_diff_abs_h,hours,Magnitude of shortest circular shift; 12-hour direction ambiguous,SLQ_L
+work_duration_clock_h,hours,Clock-derived main sleep period on workdays; flagged extremes retained,SLQ_L
+free_duration_clock_h,hours,Clock-derived main sleep period on free days; flagged extremes retained,SLQ_L
+RIDAGEYR,released_years,80 represents 80+; summaries describe top-coded released age,DEMO_L
+BMXBMI,kg/m^2,Independent auxiliary adult BMI sample; not conditional on main sample,BMX_L

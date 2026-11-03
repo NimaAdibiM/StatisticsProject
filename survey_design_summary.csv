@@ -1,0 +1,6 @@
+﻿universe,n,n_strata,n_stratum_psu_cells,n_strata_with_fewer_than_two_psus,positive_mec_weight_n,note
+DEMO,11933,15,30,0,8860,descriptive coverage; not variance estimation
+adult18,8153,15,30,0,6337,descriptive coverage; not variance estimation
+MEC_positive,8860,15,30,0,8860,descriptive coverage; not variance estimation
+main,5340,15,30,0,5340,descriptive coverage; not variance estimation
+bmi_adult,6235,15,30,0,6235,descriptive coverage; not variance estimation

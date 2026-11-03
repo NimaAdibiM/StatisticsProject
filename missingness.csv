@@ -1,0 +1,16 @@
+﻿sample,variable,denominator,n_valid,n_missing,percent_missing
+adult18,phq9,8153,5455,2698,33.092113332515638
+adult18,duration_diff_clock_h,8153,7936,217,2.661596958174905
+adult18,midpoint_diff_signed_h,8153,7936,217,2.661596958174905
+adult18,midpoint_diff_abs_h,8153,7936,217,2.661596958174905
+adult18,work_duration_clock_h,8153,7987,166,2.0360603458849504
+adult18,free_duration_clock_h,8153,7984,169,2.0728566171961242
+adult18,RIDAGEYR,8153,8153,0,0
+sample_main,phq9,5340,5340,0,0
+sample_main,duration_diff_clock_h,5340,5340,0,0
+sample_main,midpoint_diff_signed_h,5340,5340,0,0
+sample_main,midpoint_diff_abs_h,5340,5340,0,0
+sample_main,work_duration_clock_h,5340,5340,0,0
+sample_main,free_duration_clock_h,5340,5340,0,0
+sample_main,RIDAGEYR,5340,5340,0,0
+sample_auxiliary_bmi_adult,BMXBMI,6235,6235,0,0

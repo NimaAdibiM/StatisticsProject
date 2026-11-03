@@ -1,0 +1,5 @@
+# Verified preparation core; use with -c alongside the original requirements.txt.
+# Observed execution: Linux CPython 3.12.14; Windows/Python 3.13 is not executed here.
+numpy==2.3.5
+pandas==2.3.3
+pyreadstat==1.3.7

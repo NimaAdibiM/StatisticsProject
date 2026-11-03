@@ -1,0 +1,30 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "checks": {
+    "PASS": 1658,
+    "WARN": 104
+  },
+  "rows_all": 11933,
+  "rows_adult18": 8153,
+  "sample_main": 5340,
+  "raw_files_modified": false,
+  "prepared": [
+    {
+      "path": "data\\processed\\local_20261103T142809_850028Z\\nhanes_prepared_all.csv.gz",
+      "bytes": 1013300,
+      "sha256": "692d2dcf48d2cd01df9fa61a452726e9ee51752d9f1548a2f79e946628fe7886"
+    },
+    {
+      "path": "data\\processed\\local_20261103T142809_850028Z\\nhanes_prepared_adult18.csv.gz",
+      "bytes": 757908,
+      "sha256": "2856c2e44e480ca21a3597fbd378474d88bb8e2b60aaca606c0594f4bccd098a"
+    }
+  ],
+  "report": "reports\\phase1\\preparation\\local_20261103T142809_850028Z",
+  "limitations": [
+    "Windows/Python 3.13 execution must be verified on Windows; actual environment recorded",
+    "Pandas read_sas diagnostic can misdecode real zero: not used as data source",
+    "Blank reasons beyond documented age/MEC/skip/disclosure rules remain unknown",
+    "Prepared sample flags do not implement survey variance estimation or remove item nonresponse bias"
+  ]
+}

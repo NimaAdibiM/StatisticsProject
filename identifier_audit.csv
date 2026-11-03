@@ -1,0 +1,6 @@
+﻿file,rows,missing_key_column,missing,wrong_type,infinite,nonpositive,fractional,imprecise_integer,duplicate_key_excess,duplicate_key_rows,exact_duplicate_excess,equal_payload_excess,usable_unique,valid
+DEMO_L,11933,0,0,0,0,0,0,0,0,0,0,50,11933,True
+SLQ_L,8501,0,0,0,0,0,0,0,0,0,0,4954,8501,True
+DPQ_L,6337,0,0,0,0,0,0,0,0,0,0,4422,6337,True
+OCQ_L,8501,0,0,0,0,0,0,0,0,0,0,8102,8501,True
+BMX_L,8860,0,0,0,0,0,0,0,0,0,0,68,8860,True

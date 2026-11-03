@@ -1,0 +1,1763 @@
+﻿area,control,status,actual,expected
+A,manifest_file_set,PASS,"['DEMO_L.xpt', 'SLQ_L.xpt', 'DPQ_L.xpt', 'OCQ_L.xpt', 'BMX_L.xpt']","['DEMO_L', 'SLQ_L', 'DPQ_L', 'OCQ_L', 'BMX_L']"
+A,DEMO_L_CDC_archived_HTTP_evidence,PASS,bytes=2582160; sha256=ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23; archived_URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt; HTTP=200; recorded_status=PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt; matching bytes and digest in BOTH archived HTTP records; HTTP 200
+A,DEMO_L_CDC_evidence_timestamps,PASS,initial=2026-11-03T08:08:52.953771+00:00; recheck=2026-11-03T08:26:16.170596+00:00,"parseable, timezone-aware timestamps for archived downloads and codebook"
+A,DEMO_L_CDC_codebook_document_identity,PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm; file=DEMO_L.xpt; snapshot_sha256=d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm; same-cycle CDC codebook identity and archived digest
+A,SLQ_L_CDC_archived_HTTP_evidence,PASS,bytes=375840; sha256=918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741; archived_URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt; HTTP=200; recorded_status=PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt; matching bytes and digest in BOTH archived HTTP records; HTTP 200
+A,SLQ_L_CDC_evidence_timestamps,PASS,initial=2026-11-03T08:08:52.985791+00:00; recheck=2026-11-03T08:26:16.170799+00:00,"parseable, timezone-aware timestamps for archived downloads and codebook"
+A,SLQ_L_CDC_codebook_document_identity,PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.htm; file=SLQ_L.xpt; snapshot_sha256=317a1ccc81fede563dc18194e3341599e6b9fcaf4368915db7463c32a2f42dd4,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.htm; same-cycle CDC codebook identity and archived digest
+A,DPQ_L_CDC_archived_HTTP_evidence,PASS,bytes=560000; sha256=25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b; archived_URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt; HTTP=200; recorded_status=PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt; matching bytes and digest in BOTH archived HTTP records; HTTP 200
+A,DPQ_L_CDC_evidence_timestamps,PASS,initial=2026-11-03T08:08:53.034656+00:00; recheck=2026-11-03T08:26:16.171141+00:00,"parseable, timezone-aware timestamps for archived downloads and codebook"
+A,DPQ_L_CDC_codebook_document_identity,PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.htm; file=DPQ_L.xpt; snapshot_sha256=5e30267792c93b4344564fba89b4de2ad6734a0ae55eb8391aba70d46c917598,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.htm; same-cycle CDC codebook identity and archived digest
+A,OCQ_L_CDC_archived_HTTP_evidence,PASS,bytes=409680; sha256=1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4; archived_URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/OCQ_L.xpt; HTTP=200; recorded_status=PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/OCQ_L.xpt; matching bytes and digest in BOTH archived HTTP records; HTTP 200
+A,OCQ_L_CDC_evidence_timestamps,PASS,initial=2026-11-03T08:08:53.051214+00:00; recheck=2026-11-03T08:26:16.171673+00:00,"parseable, timezone-aware timestamps for archived downloads and codebook"
+A,OCQ_L_CDC_codebook_document_identity,PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/OCQ_L.htm; file=OCQ_L.xpt; snapshot_sha256=169d181c811c0055ccf1943ad942eb73e398ee49a25b4afd1e231a17683b3013,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/OCQ_L.htm; same-cycle CDC codebook identity and archived digest
+A,BMX_L_CDC_archived_HTTP_evidence,PASS,bytes=1563200; sha256=44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170; archived_URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt; HTTP=200; recorded_status=PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt; matching bytes and digest in BOTH archived HTTP records; HTTP 200
+A,BMX_L_CDC_evidence_timestamps,PASS,initial=2026-11-03T08:08:53.109893+00:00; recheck=2026-11-03T08:26:16.172183+00:00,"parseable, timezone-aware timestamps for archived downloads and codebook"
+A,BMX_L_CDC_codebook_document_identity,PASS,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.htm; file=BMX_L.xpt; snapshot_sha256=1d10934773f995bf994cca2f3e1de1e7bd2901f79c519b3faa88c1e3d4eaa18c,URL=https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.htm; same-cycle CDC codebook identity and archived digest
+A,raw_XPT_file_set,PASS,"['BMX_L.xpt', 'DEMO_L.xpt', 'DPQ_L.xpt', 'OCQ_L.xpt', 'SLQ_L.xpt']","['DEMO_L.xpt', 'SLQ_L.xpt', 'DPQ_L.xpt', 'OCQ_L.xpt', 'BMX_L.xpt']"
+A,DEMO_L_sha256_bundle,PASS,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23
+A,DEMO_L_sha256_CDC_archived_verification,PASS,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23
+A,DEMO_L_codebook_snapshot_hash,PASS,d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975,d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975
+A,DEMO_L_independent_full_shape,PASS,"(11933, 27)","(11933, 27)"
+A,DEMO_L_pandas_shape,PASS,"(11933, 27)","(11933, 27)"
+A,DEMO_L_SEQN_IBM_decode,PASS,0,0
+A,DEMO_L_SEQN_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_SEQN_pandas_diagnostic,PASS,0,0
+A,DEMO_L_SDDSRVYR_IBM_decode,PASS,0,0
+A,DEMO_L_SDDSRVYR_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_SDDSRVYR_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDSTATR_IBM_decode,PASS,0,0
+A,DEMO_L_RIDSTATR_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_RIDSTATR_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIAGENDR_IBM_decode,PASS,0,0
+A,DEMO_L_RIAGENDR_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_RIAGENDR_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDAGEYR_IBM_decode,PASS,0,0
+A,DEMO_L_RIDAGEYR_zero_and_SAS_missing,PASS,"zero=189,missing=0","raw_zero=189,tags={}"
+A,DEMO_L_RIDAGEYR_pandas_diagnostic,WARN,189,0
+A,DEMO_L_RIDAGEMN_IBM_decode,PASS,0,0
+A,DEMO_L_RIDAGEMN_zero_and_SAS_missing,PASS,"zero=17,missing=11556","raw_zero=17,tags={'.': 11556}"
+A,DEMO_L_RIDAGEMN_pandas_diagnostic,WARN,17,0
+A,DEMO_L_RIDRETH1_IBM_decode,PASS,0,0
+A,DEMO_L_RIDRETH1_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_RIDRETH1_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDRETH3_IBM_decode,PASS,0,0
+A,DEMO_L_RIDRETH3_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_RIDRETH3_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDEXMON_IBM_decode,PASS,0,0
+A,DEMO_L_RIDEXMON_zero_and_SAS_missing,PASS,"zero=0,missing=3073","raw_zero=0,tags={'.': 3073}"
+A,DEMO_L_RIDEXMON_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDEXAGM_IBM_decode,PASS,0,0
+A,DEMO_L_RIDEXAGM_zero_and_SAS_missing,PASS,"zero=4,missing=9146","raw_zero=4,tags={'.': 9146}"
+A,DEMO_L_RIDEXAGM_pandas_diagnostic,WARN,4,0
+A,DEMO_L_DMQMILIZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMQMILIZ_zero_and_SAS_missing,PASS,"zero=0,missing=3632","raw_zero=0,tags={'.': 3632}"
+A,DEMO_L_DMQMILIZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDBORN4_IBM_decode,PASS,0,0
+A,DEMO_L_DMDBORN4_zero_and_SAS_missing,PASS,"zero=0,missing=19","raw_zero=0,tags={'.': 19}"
+A,DEMO_L_DMDBORN4_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDYRUSR_IBM_decode,PASS,0,0
+A,DEMO_L_DMDYRUSR_zero_and_SAS_missing,PASS,"zero=0,missing=10058","raw_zero=0,tags={'.': 10058}"
+A,DEMO_L_DMDYRUSR_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDEDUC2_IBM_decode,PASS,0,0
+A,DEMO_L_DMDEDUC2_zero_and_SAS_missing,PASS,"zero=0,missing=4139","raw_zero=0,tags={'.': 4139}"
+A,DEMO_L_DMDEDUC2_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDMARTZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDMARTZ_zero_and_SAS_missing,PASS,"zero=0,missing=4141","raw_zero=0,tags={'.': 4141}"
+A,DEMO_L_DMDMARTZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_RIDEXPRG_IBM_decode,PASS,0,0
+A,DEMO_L_RIDEXPRG_zero_and_SAS_missing,PASS,"zero=0,missing=10430","raw_zero=0,tags={'.': 10430}"
+A,DEMO_L_RIDEXPRG_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHHSIZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHHSIZ_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_DMDHHSIZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHRGND_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHRGND_zero_and_SAS_missing,PASS,"zero=0,missing=7818","raw_zero=0,tags={'.': 7818}"
+A,DEMO_L_DMDHRGND_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHRAGZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHRAGZ_zero_and_SAS_missing,PASS,"zero=0,missing=7809","raw_zero=0,tags={'.': 7809}"
+A,DEMO_L_DMDHRAGZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHREDZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHREDZ_zero_and_SAS_missing,PASS,"zero=0,missing=8187","raw_zero=0,tags={'.': 8187}"
+A,DEMO_L_DMDHREDZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHRMAZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHRMAZ_zero_and_SAS_missing,PASS,"zero=0,missing=7913","raw_zero=0,tags={'.': 7913}"
+A,DEMO_L_DMDHRMAZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_DMDHSEDZ_IBM_decode,PASS,0,0
+A,DEMO_L_DMDHSEDZ_zero_and_SAS_missing,PASS,"zero=0,missing=9806","raw_zero=0,tags={'.': 9806}"
+A,DEMO_L_DMDHSEDZ_pandas_diagnostic,PASS,0,0
+A,DEMO_L_WTINT2YR_IBM_decode,PASS,0,0
+A,DEMO_L_WTINT2YR_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_WTINT2YR_pandas_diagnostic,PASS,0,0
+A,DEMO_L_WTMEC2YR_IBM_decode,PASS,0,0
+A,DEMO_L_WTMEC2YR_zero_and_SAS_missing,PASS,"zero=3073,missing=0","raw_zero=3073,tags={}"
+A,DEMO_L_WTMEC2YR_pandas_diagnostic,WARN,3073,0
+A,DEMO_L_SDMVSTRA_IBM_decode,PASS,0,0
+A,DEMO_L_SDMVSTRA_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_SDMVSTRA_pandas_diagnostic,PASS,0,0
+A,DEMO_L_SDMVPSU_IBM_decode,PASS,0,0
+A,DEMO_L_SDMVPSU_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DEMO_L_SDMVPSU_pandas_diagnostic,PASS,0,0
+A,DEMO_L_INDFMPIR_IBM_decode,PASS,0,0
+A,DEMO_L_INDFMPIR_zero_and_SAS_missing,PASS,"zero=100,missing=2041","raw_zero=100,tags={'.': 2041}"
+A,DEMO_L_INDFMPIR_pandas_diagnostic,WARN,100,0
+B,DEMO_L_XPT_storage_inventory,PASS,"27 ordered columns, types/widths/offsets checked",27
+B,DEMO_L_CDC_release_schema,PASS,exact documented release inventory,published variables equal XPT columns; known check items excluded
+B,DEMO_L_CDC_document_order,PASS,"['SEQN', 'SDDSRVYR', 'RIDSTATR', 'RIAGENDR', 'RIDAGEYR', 'RIDAGEMN', 'RIDRETH1', 'RIDRETH3', 'RIDEXMON', 'RIDEXAGM', 'DMQMILIZ', 'DMDBORN4', 'DMDYRUSR', 'DMDEDUC2', 'DMDMARTZ', 'RIDEXPRG', 'DMDHHSIZ', 'DMDHRGND', 'DMDHRAGZ', 'DMDHREDZ', 'DMDHRMAZ', 'DMDHSEDZ', 'WTINT2YR', 'WTMEC2YR', 'SDMVSTRA', 'SDMVPSU', 'INDFMPIR']","['SEQN', 'SDDSRVYR', 'RIDSTATR', 'RIAGENDR', 'RIDAGEYR', 'RIDAGEMN', 'RIDRETH1', 'RIDRETH3', 'RIDEXMON', 'RIDEXAGM', 'DMQMILIZ', 'DMDBORN4', 'DMDYRUSR', 'DMDEDUC2', 'DMDMARTZ', 'RIDEXPRG', 'DMDHHSIZ', 'DMDHRGND', 'DMDHRAGZ', 'DMDHREDZ', 'DMDHRMAZ', 'DMDHSEDZ', 'WTINT2YR', 'WTMEC2YR', 'SDMVSTRA', 'SDMVPSU', 'INDFMPIR']"
+B,DEMO_L_semantic_required_variables,PASS,"{'ok': True, 'missing': [], 'undocumented': [], 'classified_core_count': 10, 'released_count': 27}",all selected variables documented by same-cycle CDC codebook
+B,DEMO_L_SEQN_valid_unique,PASS,"{'rows': 11933, 'missing_key_column': 0, 'missing': 0, 'wrong_type': 0, 'infinite': 0, 'nonpositive': 0, 'fractional': 0, 'imprecise_integer': 0, 'duplicate_key_excess': 0, 'duplicate_key_rows': 0, 'exact_duplicate_excess': 0, 'equal_payload_excess': 50, 'usable_unique': 11933, 'valid': True}",positive finite integral unique SEQN; missing and duplicate counts separate
+B,DEMO_L_exact_duplicate_rows,PASS,0,0
+B,DEMO_L_equal_payloads_are_not_duplicate_people,PASS,50,not an exclusion; equal answers allowed
+B,DEMO_L_SEQN_label,PASS,Respondent sequence number,Respondent sequence number
+B,DEMO_L_SDDSRVYR_label,PASS,Data release cycle,Data release cycle
+B,DEMO_L_SDDSRVYR_CDC_frequency_12,PASS,11933,11933
+B,DEMO_L_SDDSRVYR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_SDDSRVYR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_SDDSRVYR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDSTATR_label,PASS,Interview/Examination status,Interview/Examination status
+B,DEMO_L_RIDSTATR_CDC_frequency_1,PASS,3073,3073
+B,DEMO_L_RIDSTATR_CDC_frequency_2,PASS,8860,8860
+B,DEMO_L_RIDSTATR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_RIDSTATR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDSTATR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIAGENDR_label,PASS,Gender,Gender
+B,DEMO_L_RIAGENDR_CDC_frequency_1,PASS,5575,5575
+B,DEMO_L_RIAGENDR_CDC_frequency_2,PASS,6358,6358
+B,DEMO_L_RIAGENDR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_RIAGENDR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIAGENDR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDAGEYR_label,PASS,Age in years at screening,Age in years at screening
+B,DEMO_L_RIDAGEYR_CDC_frequency_0 to 79,PASS,11408,11408
+B,DEMO_L_RIDAGEYR_CDC_frequency_80,PASS,525,525
+B,DEMO_L_RIDAGEYR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_RIDAGEYR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDAGEYR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDAGEMN_label,PASS,Age in months at screening - 0 to 24 mos,Age in months at screening - 0 to 24 mos
+B,DEMO_L_RIDAGEMN_CDC_frequency_0 to 24,PASS,377,377
+B,DEMO_L_RIDAGEMN_CDC_frequency_.,PASS,11556,11556
+D,DEMO_L_RIDAGEMN_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDAGEMN_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDRETH1_label,PASS,Race/Hispanic origin,Race/Hispanic origin
+B,DEMO_L_RIDRETH1_CDC_frequency_1,PASS,1117,1117
+B,DEMO_L_RIDRETH1_CDC_frequency_2,PASS,1373,1373
+B,DEMO_L_RIDRETH1_CDC_frequency_3,PASS,6217,6217
+B,DEMO_L_RIDRETH1_CDC_frequency_4,PASS,1597,1597
+B,DEMO_L_RIDRETH1_CDC_frequency_5,PASS,1629,1629
+B,DEMO_L_RIDRETH1_CDC_frequency_.,PASS,0,0
+D,DEMO_L_RIDRETH1_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDRETH1_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDRETH3_label,PASS,Race/Hispanic origin w/ NH Asian,Race/Hispanic origin w/ NH Asian
+B,DEMO_L_RIDRETH3_CDC_frequency_1,PASS,1117,1117
+B,DEMO_L_RIDRETH3_CDC_frequency_2,PASS,1373,1373
+B,DEMO_L_RIDRETH3_CDC_frequency_3,PASS,6217,6217
+B,DEMO_L_RIDRETH3_CDC_frequency_4,PASS,1597,1597
+B,DEMO_L_RIDRETH3_CDC_frequency_6,PASS,681,681
+B,DEMO_L_RIDRETH3_CDC_frequency_7,PASS,948,948
+B,DEMO_L_RIDRETH3_CDC_frequency_.,PASS,0,0
+D,DEMO_L_RIDRETH3_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDRETH3_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDEXMON_label,PASS,Six-month time period,Six-month time period
+B,DEMO_L_RIDEXMON_CDC_frequency_1,PASS,4251,4251
+B,DEMO_L_RIDEXMON_CDC_frequency_2,PASS,4609,4609
+B,DEMO_L_RIDEXMON_CDC_frequency_.,PASS,3073,3073
+D,DEMO_L_RIDEXMON_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDEXMON_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDEXAGM_label,PASS,Age in months at exam - 0 to 19 years,Age in months at exam - 0 to 19 years
+B,DEMO_L_RIDEXAGM_CDC_frequency_0 to 239,PASS,2787,2787
+B,DEMO_L_RIDEXAGM_CDC_frequency_.,PASS,9146,9146
+D,DEMO_L_RIDEXAGM_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDEXAGM_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMQMILIZ_label,PASS,Served active duty in US Armed Forces,Served active duty in US Armed Forces
+B,DEMO_L_DMQMILIZ_CDC_frequency_1,PASS,694,694
+B,DEMO_L_DMQMILIZ_CDC_frequency_2,PASS,7606,7606
+B,DEMO_L_DMQMILIZ_CDC_frequency_7,PASS,1,1
+B,DEMO_L_DMQMILIZ_CDC_frequency_9,PASS,0,0
+B,DEMO_L_DMQMILIZ_CDC_frequency_.,PASS,3632,3632
+D,DEMO_L_DMQMILIZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMQMILIZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDBORN4_label,PASS,Country of birth,Country of birth
+B,DEMO_L_DMDBORN4_CDC_frequency_1,PASS,10039,10039
+B,DEMO_L_DMDBORN4_CDC_frequency_2,PASS,1875,1875
+B,DEMO_L_DMDBORN4_CDC_frequency_77,PASS,0,0
+B,DEMO_L_DMDBORN4_CDC_frequency_99,PASS,0,0
+B,DEMO_L_DMDBORN4_CDC_frequency_.,PASS,19,19
+D,DEMO_L_DMDBORN4_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDBORN4_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDYRUSR_label,PASS,Length of time in US,Length of time in US
+B,DEMO_L_DMDYRUSR_CDC_frequency_1,PASS,101,101
+B,DEMO_L_DMDYRUSR_CDC_frequency_2,PASS,260,260
+B,DEMO_L_DMDYRUSR_CDC_frequency_3,PASS,225,225
+B,DEMO_L_DMDYRUSR_CDC_frequency_4,PASS,160,160
+B,DEMO_L_DMDYRUSR_CDC_frequency_5,PASS,158,158
+B,DEMO_L_DMDYRUSR_CDC_frequency_6,PASS,912,912
+B,DEMO_L_DMDYRUSR_CDC_frequency_77,PASS,13,13
+B,DEMO_L_DMDYRUSR_CDC_frequency_99,PASS,46,46
+B,DEMO_L_DMDYRUSR_CDC_frequency_.,PASS,10058,10058
+D,DEMO_L_DMDYRUSR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDYRUSR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDEDUC2_label,PASS,Education level - Adults 20+,Education level - Adults 20+
+B,DEMO_L_DMDEDUC2_CDC_frequency_1,PASS,373,373
+B,DEMO_L_DMDEDUC2_CDC_frequency_2,PASS,666,666
+B,DEMO_L_DMDEDUC2_CDC_frequency_3,PASS,1749,1749
+B,DEMO_L_DMDEDUC2_CDC_frequency_4,PASS,2370,2370
+B,DEMO_L_DMDEDUC2_CDC_frequency_5,PASS,2625,2625
+B,DEMO_L_DMDEDUC2_CDC_frequency_7,PASS,0,0
+B,DEMO_L_DMDEDUC2_CDC_frequency_9,PASS,11,11
+B,DEMO_L_DMDEDUC2_CDC_frequency_.,PASS,4139,4139
+D,DEMO_L_DMDEDUC2_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDEDUC2_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDMARTZ_label,PASS,Marital status,Marital status
+B,DEMO_L_DMDMARTZ_CDC_frequency_1,PASS,4136,4136
+B,DEMO_L_DMDMARTZ_CDC_frequency_2,PASS,2022,2022
+B,DEMO_L_DMDMARTZ_CDC_frequency_3,PASS,1625,1625
+B,DEMO_L_DMDMARTZ_CDC_frequency_77,PASS,4,4
+B,DEMO_L_DMDMARTZ_CDC_frequency_99,PASS,5,5
+B,DEMO_L_DMDMARTZ_CDC_frequency_.,PASS,4141,4141
+D,DEMO_L_DMDMARTZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDMARTZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_RIDEXPRG_label,PASS,Pregnancy status at exam,Pregnancy status at exam
+B,DEMO_L_RIDEXPRG_CDC_frequency_1,PASS,41,41
+B,DEMO_L_RIDEXPRG_CDC_frequency_2,PASS,1065,1065
+B,DEMO_L_RIDEXPRG_CDC_frequency_3,PASS,397,397
+B,DEMO_L_RIDEXPRG_CDC_frequency_.,PASS,10430,10430
+D,DEMO_L_RIDEXPRG_CDC_table_coverage,PASS,0,0
+D,DEMO_L_RIDEXPRG_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHHSIZ_label,PASS,Total number of people in the Household,Total number of people in the Household
+B,DEMO_L_DMDHHSIZ_CDC_frequency_1 to 6,PASS,11309,11309
+B,DEMO_L_DMDHHSIZ_CDC_frequency_7,PASS,624,624
+B,DEMO_L_DMDHHSIZ_CDC_frequency_.,PASS,0,0
+D,DEMO_L_DMDHHSIZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHHSIZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHRGND_label,PASS,HH ref person’s gender,HH ref person’s gender
+B,DEMO_L_DMDHRGND_CDC_frequency_1,PASS,1793,1793
+B,DEMO_L_DMDHRGND_CDC_frequency_2,PASS,2322,2322
+B,DEMO_L_DMDHRGND_CDC_frequency_.,PASS,7818,7818
+D,DEMO_L_DMDHRGND_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHRGND_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHRAGZ_label,PASS,HH ref person’s age in years,HH ref person’s age in years
+B,DEMO_L_DMDHRAGZ_CDC_frequency_1,PASS,83,83
+B,DEMO_L_DMDHRAGZ_CDC_frequency_2,PASS,1985,1985
+B,DEMO_L_DMDHRAGZ_CDC_frequency_3,PASS,1804,1804
+B,DEMO_L_DMDHRAGZ_CDC_frequency_4,PASS,252,252
+B,DEMO_L_DMDHRAGZ_CDC_frequency_.,PASS,7809,7809
+D,DEMO_L_DMDHRAGZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHRAGZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHREDZ_label,PASS,HH ref person’s education level,HH ref person’s education level
+B,DEMO_L_DMDHREDZ_CDC_frequency_1,PASS,550,550
+B,DEMO_L_DMDHREDZ_CDC_frequency_2,PASS,2004,2004
+B,DEMO_L_DMDHREDZ_CDC_frequency_3,PASS,1192,1192
+B,DEMO_L_DMDHREDZ_CDC_frequency_.,PASS,8187,8187
+D,DEMO_L_DMDHREDZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHREDZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHRMAZ_label,PASS,HH ref person’s marital status,HH ref person’s marital status
+B,DEMO_L_DMDHRMAZ_CDC_frequency_1,PASS,2947,2947
+B,DEMO_L_DMDHRMAZ_CDC_frequency_2,PASS,614,614
+B,DEMO_L_DMDHRMAZ_CDC_frequency_3,PASS,459,459
+B,DEMO_L_DMDHRMAZ_CDC_frequency_.,PASS,7913,7913
+D,DEMO_L_DMDHRMAZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHRMAZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_DMDHSEDZ_label,PASS,HH ref person’s spouse’s education level,HH ref person’s spouse’s education level
+B,DEMO_L_DMDHSEDZ_CDC_frequency_1,PASS,300,300
+B,DEMO_L_DMDHSEDZ_CDC_frequency_2,PASS,942,942
+B,DEMO_L_DMDHSEDZ_CDC_frequency_3,PASS,885,885
+B,DEMO_L_DMDHSEDZ_CDC_frequency_.,PASS,9806,9806
+D,DEMO_L_DMDHSEDZ_CDC_table_coverage,PASS,0,0
+D,DEMO_L_DMDHSEDZ_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_WTINT2YR_label,PASS,Full sample 2-year interview weight,Full sample 2-year interview weight
+B,DEMO_L_WTINT2YR_CDC_frequency_4584.463196 to 170968.343177,PASS,11933,11933
+B,DEMO_L_WTINT2YR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_WTINT2YR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_WTINT2YR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_WTMEC2YR_label,PASS,Full sample 2-year MEC exam weight,Full sample 2-year MEC exam weight
+B,DEMO_L_WTMEC2YR_CDC_frequency_4581.595095 to 227108.296958,PASS,8860,8860
+B,DEMO_L_WTMEC2YR_CDC_frequency_0,PASS,3073,3073
+B,DEMO_L_WTMEC2YR_CDC_frequency_.,PASS,0,0
+D,DEMO_L_WTMEC2YR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_WTMEC2YR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_SDMVSTRA_label,PASS,Masked variance pseudo-stratum,Masked variance pseudo-stratum
+B,DEMO_L_SDMVSTRA_CDC_frequency_173 to 187,PASS,11933,11933
+B,DEMO_L_SDMVSTRA_CDC_frequency_.,PASS,0,0
+D,DEMO_L_SDMVSTRA_CDC_table_coverage,PASS,0,0
+D,DEMO_L_SDMVSTRA_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_SDMVPSU_label,PASS,Masked variance pseudo-PSU,Masked variance pseudo-PSU
+B,DEMO_L_SDMVPSU_CDC_frequency_1 to 2,PASS,11933,11933
+B,DEMO_L_SDMVPSU_CDC_frequency_.,PASS,0,0
+D,DEMO_L_SDMVPSU_CDC_table_coverage,PASS,0,0
+D,DEMO_L_SDMVPSU_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DEMO_L_INDFMPIR_label,PASS,Ratio of family income to poverty,Ratio of family income to poverty
+B,DEMO_L_INDFMPIR_CDC_frequency_0 to 4.99,PASS,7743,7743
+B,DEMO_L_INDFMPIR_CDC_frequency_5,PASS,2149,2149
+B,DEMO_L_INDFMPIR_CDC_frequency_.,PASS,2041,2041
+D,DEMO_L_INDFMPIR_CDC_table_coverage,PASS,0,0
+D,DEMO_L_INDFMPIR_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+A,SLQ_L_sha256_bundle,PASS,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741
+A,SLQ_L_sha256_CDC_archived_verification,PASS,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741
+A,SLQ_L_codebook_snapshot_hash,PASS,317a1ccc81fede563dc18194e3341599e6b9fcaf4368915db7463c32a2f42dd4,317a1ccc81fede563dc18194e3341599e6b9fcaf4368915db7463c32a2f42dd4
+A,SLQ_L_independent_full_shape,PASS,"(8501, 7)","(8501, 7)"
+A,SLQ_L_pandas_shape,PASS,"(8501, 7)","(8501, 7)"
+A,SLQ_L_SEQN_IBM_decode,PASS,0,0
+A,SLQ_L_SEQN_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,SLQ_L_SEQN_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLQ300_character_decode,PASS,0,0
+A,SLQ_L_SLQ300_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLQ310_character_decode,PASS,0,0
+A,SLQ_L_SLQ310_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLD012_IBM_decode,PASS,0,0
+A,SLQ_L_SLD012_zero_and_SAS_missing,PASS,"zero=0,missing=113","raw_zero=0,tags={'.': 113}"
+A,SLQ_L_SLD012_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLQ320_character_decode,PASS,0,0
+A,SLQ_L_SLQ320_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLQ330_character_decode,PASS,0,0
+A,SLQ_L_SLQ330_pandas_diagnostic,PASS,0,0
+A,SLQ_L_SLD013_IBM_decode,PASS,0,0
+A,SLQ_L_SLD013_zero_and_SAS_missing,PASS,"zero=0,missing=114","raw_zero=0,tags={'.': 114}"
+A,SLQ_L_SLD013_pandas_diagnostic,PASS,0,0
+B,SLQ_L_XPT_storage_inventory,PASS,"7 ordered columns, types/widths/offsets checked",7
+B,SLQ_L_CDC_release_schema,PASS,exact documented release inventory,published variables equal XPT columns; known check items excluded
+B,SLQ_L_CDC_document_order,PASS,"['SEQN', 'SLQ300', 'SLQ310', 'SLD012', 'SLQ320', 'SLQ330', 'SLD013']","['SEQN', 'SLQ300', 'SLQ310', 'SLD012', 'SLQ320', 'SLQ330', 'SLD013']"
+B,SLQ_L_semantic_required_variables,PASS,"{'ok': True, 'missing': [], 'undocumented': [], 'classified_core_count': 7, 'released_count': 7}",all selected variables documented by same-cycle CDC codebook
+B,SLQ_L_SEQN_valid_unique,PASS,"{'rows': 8501, 'missing_key_column': 0, 'missing': 0, 'wrong_type': 0, 'infinite': 0, 'nonpositive': 0, 'fractional': 0, 'imprecise_integer': 0, 'duplicate_key_excess': 0, 'duplicate_key_rows': 0, 'exact_duplicate_excess': 0, 'equal_payload_excess': 4954, 'usable_unique': 8501, 'valid': True}",positive finite integral unique SEQN; missing and duplicate counts separate
+B,SLQ_L_exact_duplicate_rows,PASS,0,0
+B,SLQ_L_equal_payloads_are_not_duplicate_people,PASS,4954,not an exclusion; equal answers allowed
+B,SLQ_L_SEQN_label,PASS,Respondent sequence number,Respondent sequence number
+B,SLQ_L_SLQ300_label,PASS,Usual sleep time on weekdays or workdays,Usual sleep time on weekdays or workdays
+B,SLQ_L_SLQ300_CDC_frequency_Usual sleep time on weekdays or workdays,PASS,8346,8346
+B,SLQ_L_SLQ300_CDC_frequency_77777,PASS,6,6
+B,SLQ_L_SLQ300_CDC_frequency_99999,PASS,82,82
+B,SLQ_L_SLQ300_CDC_frequency_< blank >,PASS,67,67
+D,SLQ_L_SLQ300_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLQ300_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,SLQ_L_SLQ310_label,PASS,Usual wake time on weekdays or workdays,Usual wake time on weekdays or workdays
+B,SLQ_L_SLQ310_CDC_frequency_Usual wake time on weekdays or workdays,PASS,8383,8383
+B,SLQ_L_SLQ310_CDC_frequency_77777,PASS,6,6
+B,SLQ_L_SLQ310_CDC_frequency_99999,PASS,45,45
+B,SLQ_L_SLQ310_CDC_frequency_< blank >,PASS,67,67
+D,SLQ_L_SLQ310_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLQ310_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,SLQ_L_SLD012_label,PASS,Sleep hours - weekdays or workdays,Sleep hours - weekdays or workdays
+B,SLQ_L_SLD012_CDC_frequency_3 to 13.5,PASS,8318,8318
+B,SLQ_L_SLD012_CDC_frequency_2,PASS,33,33
+B,SLQ_L_SLD012_CDC_frequency_14,PASS,37,37
+B,SLQ_L_SLD012_CDC_frequency_.,PASS,113,113
+D,SLQ_L_SLD012_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLD012_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,SLQ_L_SLQ320_label,PASS,Usual sleep time on weekends,Usual sleep time on weekends
+B,SLQ_L_SLQ320_CDC_frequency_Usual sleep time on weekends,PASS,8344,8344
+B,SLQ_L_SLQ320_CDC_frequency_77777,PASS,10,10
+B,SLQ_L_SLQ320_CDC_frequency_99999,PASS,78,78
+B,SLQ_L_SLQ320_CDC_frequency_< blank >,PASS,69,69
+D,SLQ_L_SLQ320_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLQ320_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,SLQ_L_SLQ330_label,PASS,Usual wake time on weekends,Usual wake time on weekends
+B,SLQ_L_SLQ330_CDC_frequency_Usual wake time on weekends,PASS,8374,8374
+B,SLQ_L_SLQ330_CDC_frequency_77777,PASS,8,8
+B,SLQ_L_SLQ330_CDC_frequency_99999,PASS,49,49
+B,SLQ_L_SLQ330_CDC_frequency_< blank >,PASS,70,70
+D,SLQ_L_SLQ330_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLQ330_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,SLQ_L_SLD013_label,PASS,Sleep hours - weekends,Sleep hours - weekends
+B,SLQ_L_SLD013_CDC_frequency_3 to 13.5,PASS,8302,8302
+B,SLQ_L_SLD013_CDC_frequency_2,PASS,33,33
+B,SLQ_L_SLD013_CDC_frequency_14,PASS,52,52
+B,SLQ_L_SLD013_CDC_frequency_.,PASS,114,114
+D,SLQ_L_SLD013_CDC_table_coverage,PASS,0,0
+D,SLQ_L_SLD013_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+A,DPQ_L_sha256_bundle,PASS,25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b,25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b
+A,DPQ_L_sha256_CDC_archived_verification,PASS,25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b,25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b
+A,DPQ_L_codebook_snapshot_hash,PASS,5e30267792c93b4344564fba89b4de2ad6734a0ae55eb8391aba70d46c917598,5e30267792c93b4344564fba89b4de2ad6734a0ae55eb8391aba70d46c917598
+A,DPQ_L_independent_full_shape,PASS,"(6337, 11)","(6337, 11)"
+A,DPQ_L_pandas_shape,PASS,"(6337, 11)","(6337, 11)"
+A,DPQ_L_SEQN_IBM_decode,PASS,0,0
+A,DPQ_L_SEQN_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,DPQ_L_SEQN_pandas_diagnostic,PASS,0,0
+A,DPQ_L_DPQ010_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ010_zero_and_SAS_missing,PASS,"zero=3703,missing=818","raw_zero=3703,tags={'.': 818}"
+A,DPQ_L_DPQ010_pandas_diagnostic,WARN,3703,0
+A,DPQ_L_DPQ020_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ020_zero_and_SAS_missing,PASS,"zero=3674,missing=819","raw_zero=3674,tags={'.': 819}"
+A,DPQ_L_DPQ020_pandas_diagnostic,WARN,3674,0
+A,DPQ_L_DPQ030_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ030_zero_and_SAS_missing,PASS,"zero=2772,missing=821","raw_zero=2772,tags={'.': 821}"
+A,DPQ_L_DPQ030_pandas_diagnostic,WARN,2772,0
+A,DPQ_L_DPQ040_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ040_zero_and_SAS_missing,PASS,"zero=2348,missing=823","raw_zero=2348,tags={'.': 823}"
+A,DPQ_L_DPQ040_pandas_diagnostic,WARN,2348,0
+A,DPQ_L_DPQ050_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ050_zero_and_SAS_missing,PASS,"zero=3710,missing=824","raw_zero=3710,tags={'.': 824}"
+A,DPQ_L_DPQ050_pandas_diagnostic,WARN,3710,0
+A,DPQ_L_DPQ060_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ060_zero_and_SAS_missing,PASS,"zero=3971,missing=827","raw_zero=3971,tags={'.': 827}"
+A,DPQ_L_DPQ060_pandas_diagnostic,WARN,3971,0
+A,DPQ_L_DPQ070_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ070_zero_and_SAS_missing,PASS,"zero=4036,missing=829","raw_zero=4036,tags={'.': 829}"
+A,DPQ_L_DPQ070_pandas_diagnostic,WARN,4036,0
+A,DPQ_L_DPQ080_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ080_zero_and_SAS_missing,PASS,"zero=4748,missing=829","raw_zero=4748,tags={'.': 829}"
+A,DPQ_L_DPQ080_pandas_diagnostic,WARN,4748,0
+A,DPQ_L_DPQ090_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ090_zero_and_SAS_missing,PASS,"zero=5207,missing=831","raw_zero=5207,tags={'.': 831}"
+A,DPQ_L_DPQ090_pandas_diagnostic,WARN,5207,0
+A,DPQ_L_DPQ100_IBM_decode,PASS,0,0
+A,DPQ_L_DPQ100_zero_and_SAS_missing,PASS,"zero=2573,missing=2170","raw_zero=2573,tags={'.': 2170}"
+A,DPQ_L_DPQ100_pandas_diagnostic,WARN,2573,0
+B,DPQ_L_XPT_storage_inventory,PASS,"11 ordered columns, types/widths/offsets checked",11
+B,DPQ_L_CDC_release_schema,PASS,exact documented release inventory,published variables equal XPT columns; known check items excluded
+B,DPQ_L_CDC_document_order,PASS,"['SEQN', 'DPQ010', 'DPQ020', 'DPQ030', 'DPQ040', 'DPQ050', 'DPQ060', 'DPQ070', 'DPQ080', 'DPQ090', 'DPQ100']","['SEQN', 'DPQ010', 'DPQ020', 'DPQ030', 'DPQ040', 'DPQ050', 'DPQ060', 'DPQ070', 'DPQ080', 'DPQ090', 'DPQ100']"
+B,DPQ_L_semantic_required_variables,PASS,"{'ok': True, 'missing': [], 'undocumented': [], 'classified_core_count': 11, 'released_count': 11}",all selected variables documented by same-cycle CDC codebook
+B,DPQ_L_SEQN_valid_unique,PASS,"{'rows': 6337, 'missing_key_column': 0, 'missing': 0, 'wrong_type': 0, 'infinite': 0, 'nonpositive': 0, 'fractional': 0, 'imprecise_integer': 0, 'duplicate_key_excess': 0, 'duplicate_key_rows': 0, 'exact_duplicate_excess': 0, 'equal_payload_excess': 4422, 'usable_unique': 6337, 'valid': True}",positive finite integral unique SEQN; missing and duplicate counts separate
+B,DPQ_L_exact_duplicate_rows,PASS,0,0
+B,DPQ_L_equal_payloads_are_not_duplicate_people,PASS,4422,not an exclusion; equal answers allowed
+B,DPQ_L_SEQN_label,PASS,Respondent sequence number,Respondent sequence number
+B,DPQ_L_DPQ010_label,PASS,Have little interest in doing things,Have little interest in doing things
+B,DPQ_L_DPQ010_CDC_frequency_0,PASS,3703,3703
+B,DPQ_L_DPQ010_CDC_frequency_1,PASS,1205,1205
+B,DPQ_L_DPQ010_CDC_frequency_2,PASS,334,334
+B,DPQ_L_DPQ010_CDC_frequency_3,PASS,256,256
+B,DPQ_L_DPQ010_CDC_frequency_7,PASS,5,5
+B,DPQ_L_DPQ010_CDC_frequency_9,PASS,16,16
+B,DPQ_L_DPQ010_CDC_frequency_.,PASS,818,818
+D,DPQ_L_DPQ010_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ010_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ020_label,PASS,"Feeling down, depressed, or hopeless","Feeling down, depressed, or hopeless"
+B,DPQ_L_DPQ020_CDC_frequency_0,PASS,3674,3674
+B,DPQ_L_DPQ020_CDC_frequency_1,PASS,1325,1325
+B,DPQ_L_DPQ020_CDC_frequency_2,PASS,295,295
+B,DPQ_L_DPQ020_CDC_frequency_3,PASS,214,214
+B,DPQ_L_DPQ020_CDC_frequency_7,PASS,3,3
+B,DPQ_L_DPQ020_CDC_frequency_9,PASS,7,7
+B,DPQ_L_DPQ020_CDC_frequency_.,PASS,819,819
+D,DPQ_L_DPQ020_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ020_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ030_label,PASS,Trouble sleeping or sleeping too much,Trouble sleeping or sleeping too much
+B,DPQ_L_DPQ030_CDC_frequency_0,PASS,2772,2772
+B,DPQ_L_DPQ030_CDC_frequency_1,PASS,1690,1690
+B,DPQ_L_DPQ030_CDC_frequency_2,PASS,511,511
+B,DPQ_L_DPQ030_CDC_frequency_3,PASS,536,536
+B,DPQ_L_DPQ030_CDC_frequency_7,PASS,3,3
+B,DPQ_L_DPQ030_CDC_frequency_9,PASS,4,4
+B,DPQ_L_DPQ030_CDC_frequency_.,PASS,821,821
+D,DPQ_L_DPQ030_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ030_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ040_label,PASS,Feeling tired or having little energy,Feeling tired or having little energy
+B,DPQ_L_DPQ040_CDC_frequency_0,PASS,2348,2348
+B,DPQ_L_DPQ040_CDC_frequency_1,PASS,2113,2113
+B,DPQ_L_DPQ040_CDC_frequency_2,PASS,571,571
+B,DPQ_L_DPQ040_CDC_frequency_3,PASS,474,474
+B,DPQ_L_DPQ040_CDC_frequency_7,PASS,3,3
+B,DPQ_L_DPQ040_CDC_frequency_9,PASS,5,5
+B,DPQ_L_DPQ040_CDC_frequency_.,PASS,823,823
+D,DPQ_L_DPQ040_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ040_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ050_label,PASS,Poor appetite or overeating,Poor appetite or overeating
+B,DPQ_L_DPQ050_CDC_frequency_0,PASS,3710,3710
+B,DPQ_L_DPQ050_CDC_frequency_1,PASS,1138,1138
+B,DPQ_L_DPQ050_CDC_frequency_2,PASS,371,371
+B,DPQ_L_DPQ050_CDC_frequency_3,PASS,291,291
+B,DPQ_L_DPQ050_CDC_frequency_7,PASS,0,0
+B,DPQ_L_DPQ050_CDC_frequency_9,PASS,3,3
+B,DPQ_L_DPQ050_CDC_frequency_.,PASS,824,824
+D,DPQ_L_DPQ050_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ050_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ060_label,PASS,Feeling bad about yourself,Feeling bad about yourself
+B,DPQ_L_DPQ060_CDC_frequency_0,PASS,3971,3971
+B,DPQ_L_DPQ060_CDC_frequency_1,PASS,1054,1054
+B,DPQ_L_DPQ060_CDC_frequency_2,PASS,268,268
+B,DPQ_L_DPQ060_CDC_frequency_3,PASS,212,212
+B,DPQ_L_DPQ060_CDC_frequency_7,PASS,3,3
+B,DPQ_L_DPQ060_CDC_frequency_9,PASS,2,2
+B,DPQ_L_DPQ060_CDC_frequency_.,PASS,827,827
+D,DPQ_L_DPQ060_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ060_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ070_label,PASS,Trouble concentrating on things,Trouble concentrating on things
+B,DPQ_L_DPQ070_CDC_frequency_0,PASS,4036,4036
+B,DPQ_L_DPQ070_CDC_frequency_1,PASS,989,989
+B,DPQ_L_DPQ070_CDC_frequency_2,PASS,277,277
+B,DPQ_L_DPQ070_CDC_frequency_3,PASS,203,203
+B,DPQ_L_DPQ070_CDC_frequency_7,PASS,2,2
+B,DPQ_L_DPQ070_CDC_frequency_9,PASS,1,1
+B,DPQ_L_DPQ070_CDC_frequency_.,PASS,829,829
+D,DPQ_L_DPQ070_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ070_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ080_label,PASS,Moving or speaking slowly or too fast,Moving or speaking slowly or too fast
+B,DPQ_L_DPQ080_CDC_frequency_0,PASS,4748,4748
+B,DPQ_L_DPQ080_CDC_frequency_1,PASS,511,511
+B,DPQ_L_DPQ080_CDC_frequency_2,PASS,129,129
+B,DPQ_L_DPQ080_CDC_frequency_3,PASS,108,108
+B,DPQ_L_DPQ080_CDC_frequency_7,PASS,4,4
+B,DPQ_L_DPQ080_CDC_frequency_9,PASS,8,8
+B,DPQ_L_DPQ080_CDC_frequency_.,PASS,829,829
+D,DPQ_L_DPQ080_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ080_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ090_label,PASS,Thought you would be better off dead,Thought you would be better off dead
+B,DPQ_L_DPQ090_CDC_frequency_0,PASS,5207,5207
+B,DPQ_L_DPQ090_CDC_frequency_1,PASS,209,209
+B,DPQ_L_DPQ090_CDC_frequency_2,PASS,57,57
+B,DPQ_L_DPQ090_CDC_frequency_3,PASS,28,28
+B,DPQ_L_DPQ090_CDC_frequency_7,PASS,0,0
+B,DPQ_L_DPQ090_CDC_frequency_9,PASS,5,5
+B,DPQ_L_DPQ090_CDC_frequency_.,PASS,831,831
+D,DPQ_L_DPQ090_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ090_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,DPQ_L_DPQ100_label,PASS,Difficulty these problems have caused,Difficulty these problems have caused
+B,DPQ_L_DPQ100_CDC_frequency_0,PASS,2573,2573
+B,DPQ_L_DPQ100_CDC_frequency_1,PASS,1306,1306
+B,DPQ_L_DPQ100_CDC_frequency_2,PASS,207,207
+B,DPQ_L_DPQ100_CDC_frequency_3,PASS,74,74
+B,DPQ_L_DPQ100_CDC_frequency_7,PASS,4,4
+B,DPQ_L_DPQ100_CDC_frequency_9,PASS,3,3
+B,DPQ_L_DPQ100_CDC_frequency_.,PASS,2170,2170
+D,DPQ_L_DPQ100_CDC_table_coverage,PASS,0,0
+D,DPQ_L_DPQ100_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+A,OCQ_L_sha256_bundle,PASS,1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4,1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4
+A,OCQ_L_sha256_CDC_archived_verification,PASS,1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4,1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4
+A,OCQ_L_codebook_snapshot_hash,PASS,169d181c811c0055ccf1943ad942eb73e398ee49a25b4afd1e231a17683b3013,169d181c811c0055ccf1943ad942eb73e398ee49a25b4afd1e231a17683b3013
+A,OCQ_L_independent_full_shape,PASS,"(8501, 6)","(8501, 6)"
+A,OCQ_L_pandas_shape,PASS,"(8501, 6)","(8501, 6)"
+A,OCQ_L_SEQN_IBM_decode,PASS,0,0
+A,OCQ_L_SEQN_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,OCQ_L_SEQN_pandas_diagnostic,PASS,0,0
+A,OCQ_L_OCD150_IBM_decode,PASS,0,0
+A,OCQ_L_OCD150_zero_and_SAS_missing,PASS,"zero=0,missing=16","raw_zero=0,tags={'.': 16}"
+A,OCQ_L_OCD150_pandas_diagnostic,PASS,0,0
+A,OCQ_L_OCQ180_IBM_decode,PASS,0,0
+A,OCQ_L_OCQ180_zero_and_SAS_missing,PASS,"zero=0,missing=4254","raw_zero=0,tags={'.': 4254}"
+A,OCQ_L_OCQ180_pandas_diagnostic,PASS,0,0
+A,OCQ_L_OCQ210_IBM_decode,PASS,0,0
+A,OCQ_L_OCQ210_zero_and_SAS_missing,PASS,"zero=0,missing=7060","raw_zero=0,tags={'.': 7060}"
+A,OCQ_L_OCQ210_pandas_diagnostic,PASS,0,0
+A,OCQ_L_OCQ215_IBM_decode,PASS,0,0
+A,OCQ_L_OCQ215_zero_and_SAS_missing,PASS,"zero=0,missing=3992","raw_zero=0,tags={'.': 3992}"
+A,OCQ_L_OCQ215_pandas_diagnostic,PASS,0,0
+A,OCQ_L_OCQ383_IBM_decode,PASS,0,0
+A,OCQ_L_OCQ383_zero_and_SAS_missing,PASS,"zero=0,missing=4887","raw_zero=0,tags={'.': 4887}"
+A,OCQ_L_OCQ383_pandas_diagnostic,PASS,0,0
+B,OCQ_L_XPT_storage_inventory,PASS,"6 ordered columns, types/widths/offsets checked",6
+B,OCQ_L_CDC_release_schema,PASS,exact documented release inventory,published variables equal XPT columns; known check items excluded
+B,OCQ_L_CDC_document_order,PASS,"['SEQN', 'OCD150', 'OCQ180', 'OCQ210', 'OCQ215', 'OCQ383']","['SEQN', 'OCD150', 'OCQ180', 'OCQ210', 'OCQ215', 'OCQ383']"
+B,OCQ_L_semantic_required_variables,PASS,"{'ok': True, 'missing': [], 'undocumented': [], 'classified_core_count': 6, 'released_count': 6}",all selected variables documented by same-cycle CDC codebook
+B,OCQ_L_SEQN_valid_unique,PASS,"{'rows': 8501, 'missing_key_column': 0, 'missing': 0, 'wrong_type': 0, 'infinite': 0, 'nonpositive': 0, 'fractional': 0, 'imprecise_integer': 0, 'duplicate_key_excess': 0, 'duplicate_key_rows': 0, 'exact_duplicate_excess': 0, 'equal_payload_excess': 8102, 'usable_unique': 8501, 'valid': True}",positive finite integral unique SEQN; missing and duplicate counts separate
+B,OCQ_L_exact_duplicate_rows,PASS,0,0
+B,OCQ_L_equal_payloads_are_not_duplicate_people,PASS,8102,not an exclusion; equal answers allowed
+B,OCQ_L_SEQN_label,PASS,Respondent sequence number,Respondent sequence number
+B,OCQ_L_OCD150_label,PASS,Type of work done last week,Type of work done last week
+B,OCQ_L_OCD150_CDC_frequency_1,PASS,4247,4247
+B,OCQ_L_OCD150_CDC_frequency_2,PASS,262,262
+B,OCQ_L_OCD150_CDC_frequency_3,PASS,361,361
+B,OCQ_L_OCD150_CDC_frequency_4,PASS,3613,3613
+B,OCQ_L_OCD150_CDC_frequency_7,PASS,0,0
+B,OCQ_L_OCD150_CDC_frequency_9,PASS,2,2
+B,OCQ_L_OCD150_CDC_frequency_.,PASS,16,16
+D,OCQ_L_OCD150_CDC_table_coverage,PASS,0,0
+D,OCQ_L_OCD150_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,OCQ_L_OCQ180_label,PASS,Number of hours worked in the last week,Number of hours worked in the last week
+B,OCQ_L_OCQ180_CDC_frequency_6 to 78,PASS,4092,4092
+B,OCQ_L_OCQ180_CDC_frequency_5,PASS,71,71
+B,OCQ_L_OCQ180_CDC_frequency_80,PASS,62,62
+B,OCQ_L_OCQ180_CDC_frequency_77777,PASS,3,3
+B,OCQ_L_OCQ180_CDC_frequency_99999,PASS,19,19
+B,OCQ_L_OCQ180_CDC_frequency_.,PASS,4254,4254
+D,OCQ_L_OCQ180_CDC_table_coverage,PASS,0,0
+D,OCQ_L_OCQ180_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,OCQ_L_OCQ210_label,PASS,Usually work 35 or more hours per week,Usually work 35 or more hours per week
+B,OCQ_L_OCQ210_CDC_frequency_1,PASS,510,510
+B,OCQ_L_OCQ210_CDC_frequency_2,PASS,929,929
+B,OCQ_L_OCQ210_CDC_frequency_7,PASS,1,1
+B,OCQ_L_OCQ210_CDC_frequency_9,PASS,1,1
+B,OCQ_L_OCQ210_CDC_frequency_.,PASS,7060,7060
+D,OCQ_L_OCQ210_CDC_table_coverage,PASS,0,0
+D,OCQ_L_OCQ210_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,OCQ_L_OCQ215_label,PASS,Number of days usually worked per week,Number of days usually worked per week
+B,OCQ_L_OCQ215_CDC_frequency_1 to 7,PASS,4502,4502
+B,OCQ_L_OCQ215_CDC_frequency_77,PASS,2,2
+B,OCQ_L_OCQ215_CDC_frequency_99,PASS,5,5
+B,OCQ_L_OCQ215_CDC_frequency_.,PASS,3992,3992
+D,OCQ_L_OCQ215_CDC_table_coverage,PASS,0,0
+D,OCQ_L_OCQ215_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,OCQ_L_OCQ383_label,PASS,Main reason did not work last week,Main reason did not work last week
+B,OCQ_L_OCQ383_CDC_frequency_1,PASS,321,321
+B,OCQ_L_OCQ383_CDC_frequency_2,PASS,293,293
+B,OCQ_L_OCQ383_CDC_frequency_3,PASS,1988,1988
+B,OCQ_L_OCQ383_CDC_frequency_4,PASS,705,705
+B,OCQ_L_OCQ383_CDC_frequency_5,PASS,74,74
+B,OCQ_L_OCQ383_CDC_frequency_6,PASS,34,34
+B,OCQ_L_OCQ383_CDC_frequency_7,PASS,196,196
+B,OCQ_L_OCQ383_CDC_frequency_77,PASS,1,1
+B,OCQ_L_OCQ383_CDC_frequency_99,PASS,2,2
+B,OCQ_L_OCQ383_CDC_frequency_.,PASS,4887,4887
+D,OCQ_L_OCQ383_CDC_table_coverage,PASS,0,0
+D,OCQ_L_OCQ383_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+A,BMX_L_sha256_bundle,PASS,44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170,44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170
+A,BMX_L_sha256_CDC_archived_verification,PASS,44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170,44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170
+A,BMX_L_codebook_snapshot_hash,PASS,1d10934773f995bf994cca2f3e1de1e7bd2901f79c519b3faa88c1e3d4eaa18c,1d10934773f995bf994cca2f3e1de1e7bd2901f79c519b3faa88c1e3d4eaa18c
+A,BMX_L_independent_full_shape,PASS,"(8860, 22)","(8860, 22)"
+A,BMX_L_pandas_shape,PASS,"(8860, 22)","(8860, 22)"
+A,BMX_L_SEQN_IBM_decode,PASS,0,0
+A,BMX_L_SEQN_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,BMX_L_SEQN_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMDSTATS_IBM_decode,PASS,0,0
+A,BMX_L_BMDSTATS_zero_and_SAS_missing,PASS,"zero=0,missing=0","raw_zero=0,tags={}"
+A,BMX_L_BMDSTATS_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXWT_IBM_decode,PASS,0,0
+A,BMX_L_BMXWT_zero_and_SAS_missing,PASS,"zero=0,missing=106","raw_zero=0,tags={'.': 106}"
+A,BMX_L_BMXWT_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIWT_IBM_decode,PASS,0,0
+A,BMX_L_BMIWT_zero_and_SAS_missing,PASS,"zero=0,missing=8515","raw_zero=0,tags={'.': 8515}"
+A,BMX_L_BMIWT_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXRECUM_IBM_decode,PASS,0,0
+A,BMX_L_BMXRECUM_zero_and_SAS_missing,PASS,"zero=0,missing=8406","raw_zero=0,tags={'.': 8406}"
+A,BMX_L_BMXRECUM_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIRECUM_IBM_decode,PASS,0,0
+A,BMX_L_BMIRECUM_zero_and_SAS_missing,PASS,"zero=0,missing=8842","raw_zero=0,tags={'.': 8842}"
+A,BMX_L_BMIRECUM_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXHEAD_IBM_decode,PASS,0,0
+A,BMX_L_BMXHEAD_zero_and_SAS_missing,PASS,"zero=0,missing=8790","raw_zero=0,tags={'.': 8790}"
+A,BMX_L_BMXHEAD_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIHEAD_IBM_decode,PASS,0,0
+A,BMX_L_BMIHEAD_zero_and_SAS_missing,PASS,"zero=0,missing=8860","raw_zero=0,tags={'.': 8860}"
+A,BMX_L_BMIHEAD_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXHT_IBM_decode,PASS,0,0
+A,BMX_L_BMXHT_zero_and_SAS_missing,PASS,"zero=0,missing=361","raw_zero=0,tags={'.': 361}"
+A,BMX_L_BMXHT_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIHT_IBM_decode,PASS,0,0
+A,BMX_L_BMIHT_zero_and_SAS_missing,PASS,"zero=0,missing=8726","raw_zero=0,tags={'.': 8726}"
+A,BMX_L_BMIHT_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXBMI_IBM_decode,PASS,0,0
+A,BMX_L_BMXBMI_zero_and_SAS_missing,PASS,"zero=0,missing=389","raw_zero=0,tags={'.': 389}"
+A,BMX_L_BMXBMI_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMDBMIC_IBM_decode,PASS,0,0
+A,BMX_L_BMDBMIC_zero_and_SAS_missing,PASS,"zero=0,missing=6368","raw_zero=0,tags={'.': 6368}"
+A,BMX_L_BMDBMIC_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXLEG_IBM_decode,PASS,0,0
+A,BMX_L_BMXLEG_zero_and_SAS_missing,PASS,"zero=0,missing=1525","raw_zero=0,tags={'.': 1525}"
+A,BMX_L_BMXLEG_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMILEG_IBM_decode,PASS,0,0
+A,BMX_L_BMILEG_zero_and_SAS_missing,PASS,"zero=0,missing=8464","raw_zero=0,tags={'.': 8464}"
+A,BMX_L_BMILEG_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXARML_IBM_decode,PASS,0,0
+A,BMX_L_BMXARML_zero_and_SAS_missing,PASS,"zero=0,missing=292","raw_zero=0,tags={'.': 292}"
+A,BMX_L_BMXARML_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIARML_IBM_decode,PASS,0,0
+A,BMX_L_BMIARML_zero_and_SAS_missing,PASS,"zero=0,missing=8660","raw_zero=0,tags={'.': 8660}"
+A,BMX_L_BMIARML_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXARMC_IBM_decode,PASS,0,0
+A,BMX_L_BMXARMC_zero_and_SAS_missing,PASS,"zero=0,missing=298","raw_zero=0,tags={'.': 298}"
+A,BMX_L_BMXARMC_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIARMC_IBM_decode,PASS,0,0
+A,BMX_L_BMIARMC_zero_and_SAS_missing,PASS,"zero=0,missing=8655","raw_zero=0,tags={'.': 8655}"
+A,BMX_L_BMIARMC_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXWAIST_IBM_decode,PASS,0,0
+A,BMX_L_BMXWAIST_zero_and_SAS_missing,PASS,"zero=0,missing=670","raw_zero=0,tags={'.': 670}"
+A,BMX_L_BMXWAIST_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIWAIST_IBM_decode,PASS,0,0
+A,BMX_L_BMIWAIST_zero_and_SAS_missing,PASS,"zero=0,missing=8513","raw_zero=0,tags={'.': 8513}"
+A,BMX_L_BMIWAIST_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMXHIP_IBM_decode,PASS,0,0
+A,BMX_L_BMXHIP_zero_and_SAS_missing,PASS,"zero=0,missing=2084","raw_zero=0,tags={'.': 2084}"
+A,BMX_L_BMXHIP_pandas_diagnostic,PASS,0,0
+A,BMX_L_BMIHIP_IBM_decode,PASS,0,0
+A,BMX_L_BMIHIP_zero_and_SAS_missing,PASS,"zero=0,missing=8499","raw_zero=0,tags={'.': 8499}"
+A,BMX_L_BMIHIP_pandas_diagnostic,PASS,0,0
+B,BMX_L_XPT_storage_inventory,PASS,"22 ordered columns, types/widths/offsets checked",22
+B,BMX_L_CDC_release_schema,PASS,exact documented release inventory,published variables equal XPT columns; known check items excluded
+B,BMX_L_CDC_document_order,PASS,"['SEQN', 'BMDSTATS', 'BMXWT', 'BMIWT', 'BMXRECUM', 'BMIRECUM', 'BMXHEAD', 'BMIHEAD', 'BMXHT', 'BMIHT', 'BMXBMI', 'BMDBMIC', 'BMXLEG', 'BMILEG', 'BMXARML', 'BMIARML', 'BMXARMC', 'BMIARMC', 'BMXWAIST', 'BMIWAIST', 'BMXHIP', 'BMIHIP']","['SEQN', 'BMDSTATS', 'BMXWT', 'BMIWT', 'BMXRECUM', 'BMIRECUM', 'BMXHEAD', 'BMIHEAD', 'BMXHT', 'BMIHT', 'BMXBMI', 'BMDBMIC', 'BMXLEG', 'BMILEG', 'BMXARML', 'BMIARML', 'BMXARMC', 'BMIARMC', 'BMXWAIST', 'BMIWAIST', 'BMXHIP', 'BMIHIP']"
+B,BMX_L_semantic_required_variables,PASS,"{'ok': True, 'missing': [], 'undocumented': [], 'classified_core_count': 5, 'released_count': 22}",all selected variables documented by same-cycle CDC codebook
+B,BMX_L_SEQN_valid_unique,PASS,"{'rows': 8860, 'missing_key_column': 0, 'missing': 0, 'wrong_type': 0, 'infinite': 0, 'nonpositive': 0, 'fractional': 0, 'imprecise_integer': 0, 'duplicate_key_excess': 0, 'duplicate_key_rows': 0, 'exact_duplicate_excess': 0, 'equal_payload_excess': 68, 'usable_unique': 8860, 'valid': True}",positive finite integral unique SEQN; missing and duplicate counts separate
+B,BMX_L_exact_duplicate_rows,PASS,0,0
+B,BMX_L_equal_payloads_are_not_duplicate_people,PASS,68,not an exclusion; equal answers allowed
+B,BMX_L_SEQN_label,PASS,Respondent sequence number,Respondent sequence number
+B,BMX_L_BMDSTATS_label,PASS,Body Measures Component Status Code,Body Measures Component Status Code
+B,BMX_L_BMDSTATS_CDC_frequency_1,PASS,8235,8235
+B,BMX_L_BMDSTATS_CDC_frequency_2,PASS,147,147
+B,BMX_L_BMDSTATS_CDC_frequency_3,PASS,409,409
+B,BMX_L_BMDSTATS_CDC_frequency_4,PASS,69,69
+B,BMX_L_BMDSTATS_CDC_frequency_.,PASS,0,0
+D,BMX_L_BMDSTATS_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMDSTATS_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXWT_label,PASS,Weight (kg),Weight (kg)
+B,BMX_L_BMXWT_CDC_frequency_2.7 to 248.2,PASS,8754,8754
+B,BMX_L_BMXWT_CDC_frequency_.,PASS,106,106
+D,BMX_L_BMXWT_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXWT_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIWT_label,PASS,Weight Comment,Weight Comment
+B,BMX_L_BMIWT_CDC_frequency_1,PASS,30,30
+B,BMX_L_BMIWT_CDC_frequency_3,PASS,296,296
+B,BMX_L_BMIWT_CDC_frequency_4,PASS,19,19
+B,BMX_L_BMIWT_CDC_frequency_.,PASS,8515,8515
+D,BMX_L_BMIWT_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIWT_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXRECUM_label,PASS,Recumbent Length (cm),Recumbent Length (cm)
+B,BMX_L_BMXRECUM_CDC_frequency_48.5 to 118.8,PASS,454,454
+B,BMX_L_BMXRECUM_CDC_frequency_.,PASS,8406,8406
+D,BMX_L_BMXRECUM_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXRECUM_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIRECUM_label,PASS,Recumbent Length Comment,Recumbent Length Comment
+B,BMX_L_BMIRECUM_CDC_frequency_1,PASS,18,18
+B,BMX_L_BMIRECUM_CDC_frequency_3,PASS,0,0
+B,BMX_L_BMIRECUM_CDC_frequency_.,PASS,8842,8842
+D,BMX_L_BMIRECUM_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIRECUM_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXHEAD_label,PASS,Head Circumference (cm),Head Circumference (cm)
+B,BMX_L_BMXHEAD_CDC_frequency_34.4 to 46.5,PASS,70,70
+B,BMX_L_BMXHEAD_CDC_frequency_.,PASS,8790,8790
+D,BMX_L_BMXHEAD_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXHEAD_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIHEAD_label,PASS,Head Circumference Comment,Head Circumference Comment
+B,BMX_L_BMIHEAD_CDC_frequency_1,PASS,0,0
+B,BMX_L_BMIHEAD_CDC_frequency_.,PASS,8860,8860
+D,BMX_L_BMIHEAD_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIHEAD_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXHT_label,PASS,Standing Height (cm),Standing Height (cm)
+B,BMX_L_BMXHT_CDC_frequency_79.1 to 200.7,PASS,8499,8499
+B,BMX_L_BMXHT_CDC_frequency_.,PASS,361,361
+D,BMX_L_BMXHT_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXHT_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIHT_label,PASS,Standing Height Comment,Standing Height Comment
+B,BMX_L_BMIHT_CDC_frequency_1,PASS,46,46
+B,BMX_L_BMIHT_CDC_frequency_3,PASS,88,88
+B,BMX_L_BMIHT_CDC_frequency_.,PASS,8726,8726
+D,BMX_L_BMIHT_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIHT_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXBMI_label,PASS,Body Mass Index (kg/m**2),Body Mass Index (kg/m**2)
+B,BMX_L_BMXBMI_CDC_frequency_11.1 to 74.8,PASS,8471,8471
+B,BMX_L_BMXBMI_CDC_frequency_.,PASS,389,389
+D,BMX_L_BMXBMI_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXBMI_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMDBMIC_label,PASS,BMI Category - Children/Youth,BMI Category - Children/Youth
+B,BMX_L_BMDBMIC_CDC_frequency_1,PASS,92,92
+B,BMX_L_BMDBMIC_CDC_frequency_2,PASS,1469,1469
+B,BMX_L_BMDBMIC_CDC_frequency_3,PASS,372,372
+B,BMX_L_BMDBMIC_CDC_frequency_4,PASS,559,559
+B,BMX_L_BMDBMIC_CDC_frequency_.,PASS,6368,6368
+D,BMX_L_BMDBMIC_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMDBMIC_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXLEG_label,PASS,Upper Leg Length (cm),Upper Leg Length (cm)
+B,BMX_L_BMXLEG_CDC_frequency_24.9 to 51.6,PASS,7335,7335
+B,BMX_L_BMXLEG_CDC_frequency_.,PASS,1525,1525
+D,BMX_L_BMXLEG_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXLEG_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMILEG_label,PASS,Upper Leg Length Comment,Upper Leg Length Comment
+B,BMX_L_BMILEG_CDC_frequency_1,PASS,396,396
+B,BMX_L_BMILEG_CDC_frequency_.,PASS,8464,8464
+D,BMX_L_BMILEG_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMILEG_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXARML_label,PASS,Upper Arm Length (cm),Upper Arm Length (cm)
+B,BMX_L_BMXARML_CDC_frequency_10 to 49.2,PASS,8568,8568
+B,BMX_L_BMXARML_CDC_frequency_.,PASS,292,292
+D,BMX_L_BMXARML_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXARML_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIARML_label,PASS,Upper Arm Length Comment,Upper Arm Length Comment
+B,BMX_L_BMIARML_CDC_frequency_1,PASS,200,200
+B,BMX_L_BMIARML_CDC_frequency_.,PASS,8660,8660
+D,BMX_L_BMIARML_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIARML_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXARMC_label,PASS,Arm Circumference (cm),Arm Circumference (cm)
+B,BMX_L_BMXARMC_CDC_frequency_12 to 63.3,PASS,8562,8562
+B,BMX_L_BMXARMC_CDC_frequency_.,PASS,298,298
+D,BMX_L_BMXARMC_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXARMC_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIARMC_label,PASS,Arm Circumference Comment,Arm Circumference Comment
+B,BMX_L_BMIARMC_CDC_frequency_1,PASS,205,205
+B,BMX_L_BMIARMC_CDC_frequency_.,PASS,8655,8655
+D,BMX_L_BMIARMC_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIARMC_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXWAIST_label,PASS,Waist Circumference (cm),Waist Circumference (cm)
+B,BMX_L_BMXWAIST_CDC_frequency_39.8 to 187,PASS,8190,8190
+B,BMX_L_BMXWAIST_CDC_frequency_.,PASS,670,670
+D,BMX_L_BMXWAIST_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXWAIST_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIWAIST_label,PASS,Waist Circumference Comment,Waist Circumference Comment
+B,BMX_L_BMIWAIST_CDC_frequency_1,PASS,347,347
+B,BMX_L_BMIWAIST_CDC_frequency_.,PASS,8513,8513
+D,BMX_L_BMIWAIST_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIWAIST_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMXHIP_label,PASS,Hip Circumference (cm),Hip Circumference (cm)
+B,BMX_L_BMXHIP_CDC_frequency_69.9 to 187.1,PASS,6776,6776
+B,BMX_L_BMXHIP_CDC_frequency_.,PASS,2084,2084
+D,BMX_L_BMXHIP_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMXHIP_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+B,BMX_L_BMIHIP_label,PASS,Hip Circumference Comment,Hip Circumference Comment
+B,BMX_L_BMIHIP_CDC_frequency_1,PASS,361,361
+B,BMX_L_BMIHIP_CDC_frequency_.,PASS,8499,8499
+D,BMX_L_BMIHIP_CDC_table_coverage,PASS,0,0
+D,BMX_L_BMIHIP_CDC_table_exclusive,PASS,"{'uncovered': 0, 'overlaps': 0}",each source value matches exactly one documented category
+C,DEMO_L_SLQ_L_pair_partition,PASS,"(8501, 3432, 0)",both + side-only must equal each file count
+C,DEMO_L_DPQ_L_pair_partition,PASS,"(6337, 5596, 0)",both + side-only must equal each file count
+C,DEMO_L_OCQ_L_pair_partition,PASS,"(8501, 3432, 0)",both + side-only must equal each file count
+C,DEMO_L_BMX_L_pair_partition,PASS,"(8860, 3073, 0)",both + side-only must equal each file count
+C,SLQ_L_DPQ_L_pair_partition,PASS,"(6337, 2164, 0)",both + side-only must equal each file count
+C,SLQ_L_OCQ_L_pair_partition,PASS,"(8501, 0, 0)",both + side-only must equal each file count
+C,SLQ_L_BMX_L_pair_partition,PASS,"(6615, 1886, 2245)",both + side-only must equal each file count
+C,DPQ_L_OCQ_L_pair_partition,PASS,"(6337, 0, 2164)",both + side-only must equal each file count
+C,DPQ_L_BMX_L_pair_partition,PASS,"(6337, 0, 2523)",both + side-only must equal each file count
+C,OCQ_L_BMX_L_pair_partition,PASS,"(6615, 1886, 2245)",both + side-only must equal each file count
+C,SLQ_L_no_orphan_ids,PASS,0,0
+B,SLQ_L_component_inside_documented_nominal_scope,PASS,0,0
+B,SLQ_L_nominal_eligible_without_component,PASS,0/8501 (0.000000%),eligibility does not imply participation; retain missing records
+C,SLQ_L_presence_flag_matches_source,PASS,8501,8501
+C,SLQ_L_join_partitions_reconcile,PASS,"(8501, 3432, 0)",matched + unmatched equals each source size and presence flag counts match
+C,SLQ_L_preserve_DEMO,PASS,"(11933, 11933)","(11933, 11933)"
+C,DPQ_L_no_orphan_ids,PASS,0,0
+B,DPQ_L_component_inside_documented_nominal_scope,PASS,0,0
+B,DPQ_L_nominal_eligible_without_component,PASS,0/6337 (0.000000%),eligibility does not imply participation; retain missing records
+C,DPQ_L_presence_flag_matches_source,PASS,6337,6337
+C,DPQ_L_join_partitions_reconcile,PASS,"(6337, 5596, 0)",matched + unmatched equals each source size and presence flag counts match
+C,DPQ_L_preserve_DEMO,PASS,"(11933, 11933)","(11933, 11933)"
+C,OCQ_L_no_orphan_ids,PASS,0,0
+B,OCQ_L_component_inside_documented_nominal_scope,PASS,0,0
+B,OCQ_L_nominal_eligible_without_component,PASS,0/8501 (0.000000%),eligibility does not imply participation; retain missing records
+C,OCQ_L_presence_flag_matches_source,PASS,8501,8501
+C,OCQ_L_join_partitions_reconcile,PASS,"(8501, 3432, 0)",matched + unmatched equals each source size and presence flag counts match
+C,OCQ_L_preserve_DEMO,PASS,"(11933, 11933)","(11933, 11933)"
+C,BMX_L_no_orphan_ids,PASS,0,0
+B,BMX_L_component_inside_documented_nominal_scope,PASS,0,0
+B,BMX_L_nominal_eligible_without_component,PASS,0/8860 (0.000000%),eligibility does not imply participation; retain missing records
+C,BMX_L_presence_flag_matches_source,PASS,8860,8860
+C,BMX_L_join_partitions_reconcile,PASS,"(8860, 3073, 0)",matched + unmatched equals each source size and presence flag counts match
+C,BMX_L_preserve_DEMO,PASS,"(11933, 11933)","(11933, 11933)"
+C,SEQN_preserved,PASS,exact elementwise including missing,unchanged
+C,WTMEC2YR_preserved,PASS,exact elementwise including missing,unchanged
+C,WTINT2YR_preserved,PASS,exact elementwise including missing,unchanged
+C,SDMVSTRA_preserved,PASS,exact elementwise including missing,unchanged
+C,SDMVPSU_preserved,PASS,exact elementwise including missing,unchanged
+D,DEMO_L_RIDSTATR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_RIDSTATR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_RIDSTATR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_RIDSTATR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_RIDSTATR_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDSTATR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_RIAGENDR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_RIAGENDR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_RIAGENDR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_RIAGENDR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_RIAGENDR_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIAGENDR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_RIDAGEYR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_RIDAGEYR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_RIDAGEYR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_RIDAGEYR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_RIDAGEYR_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_RIDAGEYR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_WTINT2YR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_WTINT2YR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_WTINT2YR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_WTINT2YR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_WTINT2YR_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTINT2YR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_WTMEC2YR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_WTMEC2YR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_WTMEC2YR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_WTMEC2YR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_WTMEC2YR_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_WTMEC2YR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_SDMVSTRA_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_SDMVSTRA_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_SDMVSTRA_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_SDMVSTRA_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_SDMVSTRA_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVSTRA_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_SDMVPSU_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_SDMVPSU_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_SDMVPSU_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_SDMVPSU_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_SDMVPSU_unexplained_blank,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_SDMVPSU_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DEMO_L_INDFMPIR_reason_partition,PASS,11933,11933 classified source/person states
+D,DEMO_L_INDFMPIR_all_DEMO_reconciliation,PASS,11933,11933
+D,DEMO_L_INDFMPIR_adults18_reconciliation,PASS,8153,8153
+D,DEMO_L_INDFMPIR_in_scope_reconciliation,PASS,11933,11933
+D,DEMO_L_INDFMPIR_unexplained_blank,WARN,2041/11933 (17.103830%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_no_component_record,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_invalid,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_refused,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_dont_know,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_routing_unknown,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_age_scope_uncertain,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_possible_age20_at_exam_screening19,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_bmi_uncomputable_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_bmi_uncomputable_weight_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_bmi_uncomputable_weight_and_height_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_pediatric_category_unavailable_bmi_absent,PASS,0/11933 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DEMO_L_INDFMPIR_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLQ300_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLQ300_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLQ300_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLQ300_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLQ300_unexplained_blank,WARN,14/8501 (0.164687%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_refused,WARN,6/8501 (0.070580%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_dont_know,WARN,82/8501 (0.964592%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ300_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLQ310_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLQ310_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLQ310_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLQ310_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLQ310_unexplained_blank,WARN,14/8501 (0.164687%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_refused,WARN,6/8501 (0.070580%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_dont_know,WARN,45/8501 (0.529349%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ310_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLD012_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLD012_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLD012_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLD012_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLD012_unexplained_blank,WARN,113/8501 (1.329255%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_refused,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_dont_know,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD012_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLQ320_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLQ320_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLQ320_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLQ320_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLQ320_unexplained_blank,WARN,14/8501 (0.164687%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_refused,WARN,10/8501 (0.117633%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_dont_know,WARN,78/8501 (0.917539%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ320_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLQ330_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLQ330_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLQ330_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLQ330_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLQ330_unexplained_blank,WARN,15/8501 (0.176450%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_refused,WARN,8/8501 (0.094107%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_dont_know,WARN,49/8501 (0.576403%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLQ330_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,SLQ_L_SLD013_reason_partition,PASS,11933,11933 classified source/person states
+D,SLQ_L_SLD013_all_DEMO_reconciliation,PASS,11933,11933
+D,SLQ_L_SLD013_adults18_reconciliation,PASS,8153,8153
+D,SLQ_L_SLD013_in_scope_reconciliation,PASS,8501,8501
+D,SLQ_L_SLD013_unexplained_blank,WARN,114/8501 (1.341019%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_refused,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_dont_know,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,SLQ_L_SLD013_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ010_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ010_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ010_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ010_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ010_unexplained_blank,WARN,818/6337 (12.908316%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_refused,WARN,5/6337 (0.078902%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_dont_know,WARN,16/6337 (0.252485%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ010_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ020_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ020_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ020_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ020_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ020_unexplained_blank,WARN,819/6337 (12.924097%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_refused,WARN,3/6337 (0.047341%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_dont_know,WARN,7/6337 (0.110462%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ020_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ030_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ030_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ030_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ030_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ030_unexplained_blank,WARN,821/6337 (12.955657%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_refused,WARN,3/6337 (0.047341%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_dont_know,WARN,4/6337 (0.063121%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ030_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ040_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ040_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ040_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ040_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ040_unexplained_blank,WARN,823/6337 (12.987218%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_refused,WARN,3/6337 (0.047341%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_dont_know,WARN,5/6337 (0.078902%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ040_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ050_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ050_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ050_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ050_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ050_unexplained_blank,WARN,824/6337 (13.002998%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_refused,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_dont_know,WARN,3/6337 (0.047341%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ050_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ060_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ060_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ060_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ060_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ060_unexplained_blank,WARN,827/6337 (13.050339%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_refused,WARN,3/6337 (0.047341%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_dont_know,WARN,2/6337 (0.031561%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ060_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ070_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ070_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ070_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ070_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ070_unexplained_blank,WARN,829/6337 (13.081900%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_refused,WARN,2/6337 (0.031561%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_dont_know,WARN,1/6337 (0.015780%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ070_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ080_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ080_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ080_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ080_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ080_unexplained_blank,WARN,829/6337 (13.081900%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_refused,WARN,4/6337 (0.063121%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_dont_know,WARN,8/6337 (0.126243%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ080_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ090_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ090_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ090_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ090_in_scope_reconciliation,PASS,6337,6337
+D,DPQ_L_DPQ090_unexplained_blank,WARN,831/6337 (13.113461%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_no_component_record,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_invalid,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_refused,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_dont_know,WARN,5/6337 (0.078902%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_routing_unknown,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_age_scope_uncertain,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_possible_age20_at_exam_screening19,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_bmi_uncomputable_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_bmi_uncomputable_weight_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_bmi_uncomputable_weight_and_height_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_pediatric_category_unavailable_bmi_absent,PASS,0/6337 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ090_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,DPQ_L_DPQ100_reason_partition,PASS,11933,11933 classified source/person states
+D,DPQ_L_DPQ100_all_DEMO_reconciliation,PASS,11933,11933
+D,DPQ_L_DPQ100_adults18_reconciliation,PASS,8153,8153
+D,DPQ_L_DPQ100_in_scope_reconciliation,PASS,4178,4178
+D,DPQ_L_DPQ100_unexplained_blank,WARN,11/5010 (0.219561%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_no_component_record,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_invalid,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_refused,WARN,4/5010 (0.079840%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_dont_know,WARN,3/5010 (0.059880%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_routing_unknown,WARN,832/5010 (16.606786%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_age_scope_uncertain,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_possible_age20_at_exam_screening19,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_bmi_uncomputable_height_absent,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_bmi_uncomputable_weight_absent,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_bmi_uncomputable_weight_and_height_absent,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_pediatric_category_unavailable_bmi_absent,PASS,0/5010 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,DPQ_L_DPQ100_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,OCQ_L_OCD150_reason_partition,PASS,11933,11933 classified source/person states
+D,OCQ_L_OCD150_all_DEMO_reconciliation,PASS,11933,11933
+D,OCQ_L_OCD150_adults18_reconciliation,PASS,8153,8153
+D,OCQ_L_OCD150_in_scope_reconciliation,PASS,8501,8501
+D,OCQ_L_OCD150_unexplained_blank,WARN,16/8501 (0.188213%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_no_component_record,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_invalid,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_refused,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_dont_know,WARN,2/8501 (0.023527%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_routing_unknown,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_age_scope_uncertain,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_possible_age20_at_exam_screening19,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_bmi_uncomputable_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_bmi_uncomputable_weight_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_bmi_uncomputable_weight_and_height_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_pediatric_category_unavailable_bmi_absent,PASS,0/8501 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCD150_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,OCQ_L_OCQ180_reason_partition,PASS,11933,11933 classified source/person states
+D,OCQ_L_OCQ180_all_DEMO_reconciliation,PASS,11933,11933
+D,OCQ_L_OCQ180_adults18_reconciliation,PASS,8153,8153
+D,OCQ_L_OCQ180_in_scope_reconciliation,PASS,4247,4247
+D,OCQ_L_OCQ180_unexplained_blank,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_no_component_record,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_invalid,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_refused,WARN,3/4265 (0.070340%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_dont_know,WARN,19/4265 (0.445487%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_routing_unknown,WARN,18/4265 (0.422040%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_age_scope_uncertain,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_possible_age20_at_exam_screening19,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_bmi_uncomputable_height_absent,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_bmi_uncomputable_weight_absent,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_bmi_uncomputable_weight_and_height_absent,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_pediatric_category_unavailable_bmi_absent,PASS,0/4265 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ180_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,OCQ_L_OCQ210_reason_partition,PASS,11933,11933 classified source/person states
+D,OCQ_L_OCQ210_all_DEMO_reconciliation,PASS,11933,11933
+D,OCQ_L_OCQ210_adults18_reconciliation,PASS,8153,8153
+D,OCQ_L_OCQ210_in_scope_reconciliation,PASS,1441,1441
+D,OCQ_L_OCQ210_unexplained_blank,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_no_component_record,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_invalid,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_refused,WARN,1/1459 (0.068540%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_dont_know,WARN,1/1459 (0.068540%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_routing_unknown,WARN,18/1459 (1.233722%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_age_scope_uncertain,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_possible_age20_at_exam_screening19,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_bmi_uncomputable_height_absent,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_bmi_uncomputable_weight_absent,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_bmi_uncomputable_weight_and_height_absent,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_pediatric_category_unavailable_bmi_absent,PASS,0/1459 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ210_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,OCQ_L_OCQ215_reason_partition,PASS,11933,11933 classified source/person states
+D,OCQ_L_OCQ215_all_DEMO_reconciliation,PASS,11933,11933
+D,OCQ_L_OCQ215_adults18_reconciliation,PASS,8153,8153
+D,OCQ_L_OCQ215_in_scope_reconciliation,PASS,4509,4509
+D,OCQ_L_OCQ215_unexplained_blank,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_no_component_record,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_invalid,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_refused,WARN,2/4527 (0.044179%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_dont_know,WARN,5/4527 (0.110448%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_routing_unknown,WARN,18/4527 (0.397614%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_age_scope_uncertain,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_possible_age20_at_exam_screening19,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_bmi_uncomputable_height_absent,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_bmi_uncomputable_weight_absent,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_bmi_uncomputable_weight_and_height_absent,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_pediatric_category_unavailable_bmi_absent,PASS,0/4527 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ215_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,OCQ_L_OCQ383_reason_partition,PASS,11933,11933 classified source/person states
+D,OCQ_L_OCQ383_all_DEMO_reconciliation,PASS,11933,11933
+D,OCQ_L_OCQ383_adults18_reconciliation,PASS,8153,8153
+D,OCQ_L_OCQ383_in_scope_reconciliation,PASS,3613,3613
+D,OCQ_L_OCQ383_unexplained_blank,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_no_component_record,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_invalid,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_refused,WARN,1/3631 (0.027541%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_dont_know,WARN,2/3631 (0.055081%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_routing_unknown,WARN,18/3631 (0.495731%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_age_scope_uncertain,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_possible_age20_at_exam_screening19,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_bmi_uncomputable_height_absent,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_bmi_uncomputable_weight_absent,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_bmi_uncomputable_weight_and_height_absent,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_pediatric_category_unavailable_bmi_absent,PASS,0/3631 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,OCQ_L_OCQ383_value_outside_nominal_scope,WARN,1/11933 (0.008380%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMDSTATS_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMDSTATS_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMDSTATS_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMDSTATS_in_scope_reconciliation,PASS,8860,8860
+D,BMX_L_BMDSTATS_unexplained_blank,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_no_component_record,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_invalid,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_refused,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_dont_know,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_routing_unknown,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_age_scope_uncertain,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_possible_age20_at_exam_screening19,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_bmi_uncomputable_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_bmi_uncomputable_weight_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_bmi_uncomputable_weight_and_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_pediatric_category_unavailable_bmi_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDSTATS_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXWT_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXWT_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXWT_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXWT_in_scope_reconciliation,PASS,8860,8860
+D,BMX_L_BMXWT_unexplained_blank,WARN,7/8860 (0.079007%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_no_component_record,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_invalid,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_refused,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_dont_know,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_routing_unknown,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_age_scope_uncertain,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_possible_age20_at_exam_screening19,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_bmi_uncomputable_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_bmi_uncomputable_weight_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_bmi_uncomputable_weight_and_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_pediatric_category_unavailable_bmi_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWT_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIWT_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIWT_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIWT_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIWT_in_scope_reconciliation,PASS,8860,8860
+D,BMX_L_BMIWT_unexplained_blank,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_no_component_record,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_invalid,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_refused,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_dont_know,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_routing_unknown,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_age_scope_uncertain,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_possible_age20_at_exam_screening19,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_bmi_uncomputable_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_bmi_uncomputable_weight_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_bmi_uncomputable_weight_and_height_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_pediatric_category_unavailable_bmi_absent,PASS,0/8860 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWT_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXRECUM_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXRECUM_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXRECUM_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXRECUM_in_scope_reconciliation,PASS,481,481
+D,BMX_L_BMXRECUM_unexplained_blank,WARN,1/481 (0.207900%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_no_component_record,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_invalid,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_refused,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_dont_know,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_routing_unknown,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_age_scope_uncertain,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_possible_age20_at_exam_screening19,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_bmi_uncomputable_height_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_bmi_uncomputable_weight_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_bmi_uncomputable_weight_and_height_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_pediatric_category_unavailable_bmi_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXRECUM_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIRECUM_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIRECUM_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIRECUM_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIRECUM_in_scope_reconciliation,PASS,481,481
+D,BMX_L_BMIRECUM_unexplained_blank,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_no_component_record,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_invalid,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_refused,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_dont_know,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_routing_unknown,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_age_scope_uncertain,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_possible_age20_at_exam_screening19,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_bmi_uncomputable_height_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_bmi_uncomputable_weight_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_bmi_uncomputable_weight_and_height_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_pediatric_category_unavailable_bmi_absent,PASS,0/481 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIRECUM_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXHEAD_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXHEAD_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXHEAD_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXHEAD_in_scope_reconciliation,PASS,72,72
+D,BMX_L_BMXHEAD_unexplained_blank,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_no_component_record,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_invalid,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_refused,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_dont_know,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_routing_unknown,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_age_scope_uncertain,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_possible_age20_at_exam_screening19,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_bmi_uncomputable_height_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_bmi_uncomputable_weight_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_bmi_uncomputable_weight_and_height_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_pediatric_category_unavailable_bmi_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHEAD_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIHEAD_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIHEAD_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIHEAD_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIHEAD_in_scope_reconciliation,PASS,72,72
+D,BMX_L_BMIHEAD_unexplained_blank,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_no_component_record,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_invalid,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_refused,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_dont_know,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_routing_unknown,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_age_scope_uncertain,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_possible_age20_at_exam_screening19,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_bmi_uncomputable_height_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_bmi_uncomputable_weight_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_bmi_uncomputable_weight_and_height_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_pediatric_category_unavailable_bmi_absent,PASS,0/72 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHEAD_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXHT_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXHT_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXHT_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXHT_in_scope_reconciliation,PASS,8611,8611
+D,BMX_L_BMXHT_unexplained_blank,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_no_component_record,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_invalid,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_refused,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_dont_know,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_routing_unknown,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_age_scope_uncertain,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_possible_age20_at_exam_screening19,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_bmi_uncomputable_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_bmi_uncomputable_weight_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_bmi_uncomputable_weight_and_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_pediatric_category_unavailable_bmi_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHT_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIHT_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIHT_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIHT_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIHT_in_scope_reconciliation,PASS,8611,8611
+D,BMX_L_BMIHT_unexplained_blank,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_no_component_record,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_invalid,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_refused,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_dont_know,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_routing_unknown,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_age_scope_uncertain,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_possible_age20_at_exam_screening19,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_bmi_uncomputable_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_bmi_uncomputable_weight_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_bmi_uncomputable_weight_and_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_pediatric_category_unavailable_bmi_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHT_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMXBMI_missing_despite_both_inputs_present,PASS,0/74 (0.000000%),check unexpected missing BMI with both released weight and height
+D,BMX_L_BMXBMI_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXBMI_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXBMI_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXBMI_in_scope_reconciliation,PASS,8611,8611
+D,BMX_L_BMXBMI_unexplained_blank,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_no_component_record,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_invalid,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_refused,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_dont_know,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_routing_unknown,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_age_scope_uncertain,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_possible_age20_at_exam_screening19,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_bmi_uncomputable_height_absent,WARN,37/8611 (0.429683%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_bmi_uncomputable_weight_absent,WARN,28/8611 (0.325165%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_bmi_uncomputable_weight_and_height_absent,WARN,9/8611 (0.104517%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_pediatric_category_unavailable_bmi_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXBMI_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMDBMIC_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMDBMIC_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMDBMIC_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMDBMIC_in_scope_reconciliation,PASS,2547,2547
+D,BMX_L_BMDBMIC_unexplained_blank,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_no_component_record,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_invalid,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_refused,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_dont_know,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_routing_unknown,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_age_scope_uncertain,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_possible_age20_at_exam_screening19,WARN,9/2547 (0.353357%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_bmi_uncomputable_height_absent,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_bmi_uncomputable_weight_absent,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_bmi_uncomputable_weight_and_height_absent,PASS,0/2547 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_pediatric_category_unavailable_bmi_absent,WARN,25/2547 (0.981547%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMDBMIC_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXLEG_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXLEG_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXLEG_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXLEG_in_scope_reconciliation,PASS,7801,7801
+D,BMX_L_BMXLEG_unexplained_blank,WARN,12/7801 (0.153826%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_no_component_record,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_invalid,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_refused,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_dont_know,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_routing_unknown,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_age_scope_uncertain,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_possible_age20_at_exam_screening19,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_bmi_uncomputable_height_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_bmi_uncomputable_weight_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_bmi_uncomputable_weight_and_height_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_pediatric_category_unavailable_bmi_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXLEG_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMILEG_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMILEG_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMILEG_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMILEG_in_scope_reconciliation,PASS,7801,7801
+D,BMX_L_BMILEG_unexplained_blank,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_no_component_record,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_invalid,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_refused,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_dont_know,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_routing_unknown,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_age_scope_uncertain,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_possible_age20_at_exam_screening19,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_bmi_uncomputable_height_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_bmi_uncomputable_weight_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_bmi_uncomputable_weight_and_height_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_pediatric_category_unavailable_bmi_absent,PASS,0/7801 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMILEG_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXARML_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXARML_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXARML_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXARML_in_scope_reconciliation,PASS,8841,8841
+D,BMX_L_BMXARML_unexplained_blank,WARN,4/8841 (0.045244%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_no_component_record,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_invalid,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_refused,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_dont_know,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_routing_unknown,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_age_scope_uncertain,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_possible_age20_at_exam_screening19,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_bmi_uncomputable_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_bmi_uncomputable_weight_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_bmi_uncomputable_weight_and_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_pediatric_category_unavailable_bmi_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARML_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIARML_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIARML_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIARML_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIARML_in_scope_reconciliation,PASS,8841,8841
+D,BMX_L_BMIARML_unexplained_blank,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_no_component_record,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_invalid,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_refused,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_dont_know,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_routing_unknown,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_age_scope_uncertain,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_possible_age20_at_exam_screening19,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_bmi_uncomputable_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_bmi_uncomputable_weight_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_bmi_uncomputable_weight_and_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_pediatric_category_unavailable_bmi_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARML_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXARMC_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXARMC_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXARMC_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXARMC_in_scope_reconciliation,PASS,8841,8841
+D,BMX_L_BMXARMC_unexplained_blank,WARN,5/8841 (0.056555%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_no_component_record,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_invalid,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_refused,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_dont_know,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_routing_unknown,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_age_scope_uncertain,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_possible_age20_at_exam_screening19,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_bmi_uncomputable_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_bmi_uncomputable_weight_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_bmi_uncomputable_weight_and_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_pediatric_category_unavailable_bmi_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXARMC_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIARMC_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIARMC_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIARMC_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIARMC_in_scope_reconciliation,PASS,8841,8841
+D,BMX_L_BMIARMC_unexplained_blank,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_no_component_record,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_invalid,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_refused,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_dont_know,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_routing_unknown,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_age_scope_uncertain,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_possible_age20_at_exam_screening19,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_bmi_uncomputable_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_bmi_uncomputable_weight_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_bmi_uncomputable_weight_and_height_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_pediatric_category_unavailable_bmi_absent,PASS,0/8841 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIARMC_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXWAIST_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXWAIST_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXWAIST_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXWAIST_in_scope_reconciliation,PASS,8611,8611
+D,BMX_L_BMXWAIST_unexplained_blank,WARN,8/8611 (0.092904%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_no_component_record,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_invalid,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_refused,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_dont_know,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_routing_unknown,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_age_scope_uncertain,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_possible_age20_at_exam_screening19,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_bmi_uncomputable_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_bmi_uncomputable_weight_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_bmi_uncomputable_weight_and_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_pediatric_category_unavailable_bmi_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXWAIST_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIWAIST_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIWAIST_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIWAIST_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIWAIST_in_scope_reconciliation,PASS,8611,8611
+D,BMX_L_BMIWAIST_unexplained_blank,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_no_component_record,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_invalid,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_refused,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_dont_know,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_routing_unknown,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_age_scope_uncertain,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_possible_age20_at_exam_screening19,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_bmi_uncomputable_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_bmi_uncomputable_weight_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_bmi_uncomputable_weight_and_height_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_pediatric_category_unavailable_bmi_absent,PASS,0/8611 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIWAIST_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMXHIP_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMXHIP_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMXHIP_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMXHIP_in_scope_reconciliation,PASS,7199,7199
+D,BMX_L_BMXHIP_unexplained_blank,WARN,7/7199 (0.097236%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_no_component_record,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_invalid,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_refused,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_dont_know,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_routing_unknown,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_age_scope_uncertain,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_possible_age20_at_exam_screening19,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_bmi_uncomputable_height_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_bmi_uncomputable_weight_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_bmi_uncomputable_weight_and_height_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_pediatric_category_unavailable_bmi_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMXHIP_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,BMX_L_BMIHIP_reason_partition,PASS,11933,11933 classified source/person states
+D,BMX_L_BMIHIP_all_DEMO_reconciliation,PASS,11933,11933
+D,BMX_L_BMIHIP_adults18_reconciliation,PASS,8153,8153
+D,BMX_L_BMIHIP_in_scope_reconciliation,PASS,7199,7199
+D,BMX_L_BMIHIP_unexplained_blank,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_no_component_record,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_invalid,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_refused,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_dont_know,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_routing_unknown,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_age_scope_uncertain,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_possible_age20_at_exam_screening19,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_bmi_uncomputable_height_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_bmi_uncomputable_weight_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_bmi_uncomputable_weight_and_height_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_pediatric_category_unavailable_bmi_absent,PASS,0/7199 (0.000000%),unweighted applicable/uncertain-scope records; state retained and logged
+D,BMX_L_BMIHIP_value_outside_nominal_scope,PASS,0/11933 (0.000000%),scope/routing inference only; verify before any exclusion
+D,RIDAGEYR_semantic_domain,PASS,0,0
+D,RIAGENDR_semantic_domain,PASS,0,0
+D,INDFMPIR_semantic_domain,PASS,0,0
+D,SLD012_semantic_domain,PASS,0,0
+D,SLD013_semantic_domain,PASS,0,0
+D,work_duration_interval_censored,WARN,70/8153 (0.858580%),CDC interval code; no exact duration imputation in main variables
+D,work_censored_summary_with_released_clock,WARN,17/8501 (0.199976%),CDC describes clock suppression for extremes; boundary 14h clocks may remain; preserve and report
+D,work_censored_interval_clock_conflict,PASS,0/17 (0.000000%),check literal CDC interval against clock duration; no overwrite
+D,work_CDC_rounding_difference_over_quarter_hour,PASS,0/8318 (0.000000%),compare exact clocks with released half-hour summary; retained
+D,work_equal_sleep_wake,PASS,0/8153 (0.000000%),"0h vs 24h ambiguous; main clock sample flagged false, alternative scenarios retained"
+D,work_clock_duration_extreme,WARN,18/8153 (0.220778%),project sensitivity rule <3 or >=14; no deletion from master
+D,free_duration_interval_censored,WARN,79/8153 (0.968968%),CDC interval code; no exact duration imputation in main variables
+D,free_censored_summary_with_released_clock,WARN,30/8501 (0.352900%),CDC describes clock suppression for extremes; boundary 14h clocks may remain; preserve and report
+D,free_censored_interval_clock_conflict,PASS,0/30 (0.000000%),check literal CDC interval against clock duration; no overwrite
+D,free_CDC_rounding_difference_over_quarter_hour,PASS,0/8302 (0.000000%),compare exact clocks with released half-hour summary; retained
+D,free_equal_sleep_wake,WARN,3/8153 (0.036796%),"0h vs 24h ambiguous; main clock sample flagged false, alternative scenarios retained"
+D,free_clock_duration_extreme,WARN,24/8153 (0.294370%),project sensitivity rule <3 or >=14; no deletion from master
+D,midpoint_antipodal_12h,WARN,2/8153 (0.024531%),signed direction undefined at 12h; stored -12 by convention
+D,SLQ300_invalid_clock,PASS,0/8501 (0.000000%),"syntax/range failure; raw retained, derived clock missing"
+D,SLQ300_beyond_codebook_clock_max,PASS,0/8346 (0.000000%),codebook instruction maximum; retain and inspect if found
+D,SLQ300_non_quarter_hour,WARN,27/8346 (0.323508%),not assumed impossible; retained
+D,SLQ310_invalid_clock,PASS,0/8501 (0.000000%),"syntax/range failure; raw retained, derived clock missing"
+D,SLQ310_beyond_codebook_clock_max,PASS,0/8383 (0.000000%),codebook instruction maximum; retain and inspect if found
+D,SLQ310_non_quarter_hour,WARN,143/8383 (1.705833%),not assumed impossible; retained
+D,SLQ320_invalid_clock,PASS,0/8501 (0.000000%),"syntax/range failure; raw retained, derived clock missing"
+D,SLQ320_beyond_codebook_clock_max,PASS,0/8344 (0.000000%),codebook instruction maximum; retain and inspect if found
+D,SLQ320_non_quarter_hour,WARN,21/8344 (0.251678%),not assumed impossible; retained
+D,SLQ330_invalid_clock,PASS,0/8501 (0.000000%),"syntax/range failure; raw retained, derived clock missing"
+D,SLQ330_beyond_codebook_clock_max,PASS,0/8374 (0.000000%),codebook instruction maximum; retain and inspect if found
+D,SLQ330_non_quarter_hour,WARN,22/8374 (0.262718%),not assumed impossible; retained
+D,PHQ_DPQ100_answer_without_symptom,PASS,0/6337 (0.000000%),follow-up nominal skip inconsistency; not part of PHQ-9 score
+D,PHQ_DPQ100_missing_with_symptom,WARN,11/6337 (0.173584%),follow-up missing; no effect on symptom-sum eligibility
+D,RIDAGEYR_public_topcode,WARN,525/11933 (4.399564%),"public topcode/range endpoint; preserve, not an outlier correction"
+D,INDFMPIR_public_topcode,WARN,2149/9892 (21.724626%),"public topcode/range endpoint; preserve, not an outlier correction"
+D,OCQ180_public_topcode,WARN,62/4247 (1.459854%),"public topcode/range endpoint; preserve, not an outlier correction"
+D,OCQ180_public_bottomcode,WARN,71/4247 (1.671768%),1-5 hours interval
+D,BMI_rounding_disagreement,PASS,0/8471 (0.000000%),check only; do not overwrite released BMI
+D,BMI_extreme_adult,WARN,1/6235 (0.016038%),"project plausibility screen, not CDC hard validity limits"
+F,sample_flow_matches_main,PASS,5340,5340
+F,sample_flow_partition,PASS,sequential exclusions and survivors,exact partition at every stage
+F,age_scope_18_plus,PASS,inclusive screen age (80 means 80+),"age >=18, public topcode 80"
+F,separate_sleep_sensitivity_flags,PASS,three separately labeled flags,exact logical definitions
+F,auxiliary_bmi_independent_scope,PASS,adult BMI and PHQ/sleep overlap flags,not a main-sample requirement
+F,separate_sample_subset_invariants,PASS,subset relations,all declared main-sample sensitivity flags are subsets
+F,DEMO_WTMEC2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,DEMO_WTINT2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,adult18_WTMEC2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,adult18_WTINT2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,main_WTMEC2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,main_WTINT2YR_weight_categories_partition,PASS,mutually exclusive category sum,total records in universe
+F,no_negative_or_infinite_weights,PASS,see weight_states.csv,no negative/nonfinite weights
+F,weight_exam_consistency,PASS,interview-only zero; examined positive,interview-only zero; examined positive
+F,interview_weight_positive,PASS,all interview respondents,finite positive WTINT2YR
+F,main_positive_weight_and_valid_design,PASS,5340,all main
+F,all_design_fields_valid,PASS,0,0
+F,DEMO_design_cell_partition,PASS,stratum and nested PSU cell totals,universe row count
+F,adult18_design_cell_partition,PASS,stratum and nested PSU cell totals,universe row count
+F,MEC_positive_design_cell_partition,PASS,stratum and nested PSU cell totals,universe row count
+F,main_design_cell_partition,PASS,stratum and nested PSU cell totals,universe row count
+F,bmi_adult_design_cell_partition,PASS,stratum and nested PSU cell totals,universe row count
+F,main_strata_with_one_PSU,PASS,0/15 (0.000000%),diagnostic only; later domain analysis retains full design
+C,auxiliary_values_do_not_gate_main,PASS,all primary outcome/predictor/eligibility values unchanged,no differences when all auxiliary values and presence flags are suppressed
+E,phq9_score_bounds,PASS,n=5455,"[0,27]"
+E,phq_no_sleep8_score_bounds,PASS,n=5458,"[0,24]"
+E,midpoint_signed_range,PASS,computed,"[-12,12)"
+E,onset_signed_range,PASS,computed,"[-12,12)"
+E,independent_PHQ9_sum,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_sleep_excluded_8_sum,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_PHQ9_valid_count,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_sleep_excluded_8_valid_count,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_work_duration,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_free_duration,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_duration_difference,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_work_midpoint,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_free_midpoint,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_onset_difference,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_midpoint_difference,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,circular_onset_duration_midpoint_identity,PASS,mismatch=0; n=8284,zero discrepancies against independently calculated reference
+E,derived_circular_identity,PASS,mismatch=0; n=8284,zero discrepancies against independently calculated reference
+E,independent_midpoint_antipodal,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+E,independent_onset_antipodal,PASS,mismatch=0; n=11933,zero discrepancies against independently calculated reference
+A,raw_hashes_after,PASS,before/after hashes,identical
+A,prepared_roundtrip_shape,PASS,"(11933, 154)","(11933, 154)"
+A,prepared_roundtrip_SEQN,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_WTMEC2YR,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_WTINT2YR,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_SDMVSTRA,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_SDMVPSU,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_phq9,PASS,roundtrip,exact values incl zero/missing
+A,prepared_roundtrip_phq_no_sleep8,PASS,roundtrip,exact values incl zero/missing

@@ -1,0 +1,6 @@
+﻿variable,measurement_scale,unit,analysis_role,interpretation_caveat
+phq9,discrete_quantitative,score_0_to_27,primary_outcome,Sum only with nine valid scored items
+phq_no_sleep8,discrete_quantitative,score_0_to_24,outcome_sensitivity,Excludes DPQ030; NOT the standardized PHQ-8
+duration_diff_clock_h,continuous_quantitative,hours,primary_explanatory_duration,Free-day minus workday main sleep duration
+midpoint_diff_signed_h,circular_signed_difference,hours,primary_explanatory_timing,"Shortest signed difference, conventional range [-12,12)"
+onset_diff_signed_h,circular_signed_difference,hours,sensitivity_timing,Free minus work sleep-onset timing; signed shortest displacement with ambiguous 12h tie flagged

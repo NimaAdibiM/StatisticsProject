@@ -1,0 +1,9 @@
+﻿step,enter_n,excluded_n,remaining_n,denominator,excluded_percent,status
+DEMO base,11933,0,11933,11933,0.0,PASS
+age 18+,11933,3780,8153,11933,31.67686248219224,PASS
+valid age and recorded sex,8153,0,8153,8153,0.0,PASS
+positive MEC weight,8153,1816,6337,8153,22.27400956703054,PASS
+valid survey design,6337,0,6337,6337,0.0,PASS
+nine valid PHQ items,6337,882,5455,6337,13.918257850718005,PASS
+four valid clocks,5455,113,5342,5455,2.071494042163153,PASS
+distinct sleep/wake endpoints,5342,2,5340,5342,0.037439161362785474,PASS
