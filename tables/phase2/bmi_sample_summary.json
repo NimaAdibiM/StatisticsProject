@@ -1,0 +1,42 @@
+{
+  "n_adults": 8153,
+  "columns": 154,
+  "n_main": 5340,
+  "n_bmi": 6235,
+  "A_phq9_ge10": 683,
+  "n_main_bmi_overlap": 5293,
+  "source": "data/processed/local_20261103T142809_850028Z/nhanes_prepared_adult18.csv.gz",
+  "source_sha256": "2856c2e44e480ca21a3597fbd378474d88bb8e2b60aaca606c0594f4bccd098a",
+  "sorted_main_seqn_sha256": "d332b02b567684d73600f6bcd865bb869b8acd985ed860742b5d1a1463fd5269",
+  "sorted_bmi_seqn_sha256": "f9d5150555ce95cf0a8547ed6e78a28d37063c098634d12bcd6aa9d4581a25d2",
+  "bmi_variable": "BMXBMI",
+  "bmi_unit": "kg/m^2",
+  "bmi_inclusion_flow": {
+    "adults": 8153,
+    "positive_mec": 6337,
+    "survey_design": 6337,
+    "bmx_record": 6337,
+    "positive_bmi": 6235
+  },
+  "bmi_exclusions": {
+    "no_positive_weight": 1816,
+    "invalid_design": 0,
+    "no_bmx_record": 0,
+    "missing_bmi": 102,
+    "nonpositive_bmi": 0
+  },
+  "main_sleep_missing_n": 0,
+  "main_phq_missing_n": 0,
+  "bmi_missing_n": 0,
+  "count_weight_variable": null,
+  "bmi_weight_variable": "WTMEC2YR",
+  "valid_bmi_weights_n": 6235,
+  "bmi_only_n": 942,
+  "main_only_n": 47,
+  "work_a_match": {
+    "run": "work_a_20261120T185930_492429Z_a1715624",
+    "file": "reports/phase2/work_a/work_a_20261120T185930_492429Z_a1715624/derived_events.csv.gz",
+    "matched": 5340,
+    "sha256": "bbe6446e0051a0cf445899d9c515fadfe6c2443a3fe47ada7880a4a15d2760b3"
+  }
+}

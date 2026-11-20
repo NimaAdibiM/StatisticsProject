@@ -1,0 +1,228 @@
+{
+  "data_cycle": "August 2021–August 2023",
+  "adult_input": {
+    "path": "data/processed/local_20261103T142809_850028Z/nhanes_prepared_adult18.csv.gz",
+    "sha256": "2856c2e44e480ca21a3597fbd378474d88bb8e2b60aaca606c0594f4bccd098a",
+    "rows": 8153,
+    "columns": 154
+  },
+  "master_input": {
+    "path": "data/processed/local_20261103T142809_850028Z/nhanes_prepared_all.csv.gz",
+    "sha256": "692d2dcf48d2cd01df9fa61a452726e9ee51752d9f1548a2f79e946628fe7886",
+    "rows": 11933,
+    "columns": 154
+  },
+  "sample_main_n": 5340,
+  "sample_main_unique_seqn_n": 5340,
+  "sample_main_id_sha256": "d332b02b567684d73600f6bcd865bb869b8acd985ed860742b5d1a1463fd5269",
+  "identical_pairs_and_weight_perspectives": true,
+  "adult_rows_match_master": true,
+  "sample_flow": [
+    {
+      "step": "DEMO base",
+      "enter_n": 11933,
+      "excluded_n": 0,
+      "remaining_n": 11933
+    },
+    {
+      "step": "age 18+",
+      "enter_n": 11933,
+      "excluded_n": 3780,
+      "remaining_n": 8153
+    },
+    {
+      "step": "valid age and recorded sex",
+      "enter_n": 8153,
+      "excluded_n": 0,
+      "remaining_n": 8153
+    },
+    {
+      "step": "positive MEC weight",
+      "enter_n": 8153,
+      "excluded_n": 1816,
+      "remaining_n": 6337
+    },
+    {
+      "step": "valid survey design",
+      "enter_n": 6337,
+      "excluded_n": 0,
+      "remaining_n": 6337
+    },
+    {
+      "step": "nine valid PHQ items",
+      "enter_n": 6337,
+      "excluded_n": 882,
+      "remaining_n": 5455
+    },
+    {
+      "step": "four valid clocks",
+      "enter_n": 5455,
+      "excluded_n": 113,
+      "remaining_n": 5342
+    },
+    {
+      "step": "distinct sleep/wake endpoints",
+      "enter_n": 5342,
+      "excluded_n": 2,
+      "remaining_n": 5340
+    }
+  ],
+  "positive_finite_mec_weights_n": 5340,
+  "weight_sum": 215248366.822567,
+  "weight_min": 5424.587296,
+  "weight_max": 227108.296958,
+  "strata_n": 15,
+  "stratum_psu_n": 30,
+  "stratum_psu_counts": [
+    {
+      "SDMVSTRA": 173,
+      "SDMVPSU": 1,
+      "n": 207
+    },
+    {
+      "SDMVSTRA": 173,
+      "SDMVPSU": 2,
+      "n": 205
+    },
+    {
+      "SDMVSTRA": 174,
+      "SDMVPSU": 1,
+      "n": 141
+    },
+    {
+      "SDMVSTRA": 174,
+      "SDMVPSU": 2,
+      "n": 195
+    },
+    {
+      "SDMVSTRA": 175,
+      "SDMVPSU": 1,
+      "n": 219
+    },
+    {
+      "SDMVSTRA": 175,
+      "SDMVPSU": 2,
+      "n": 176
+    },
+    {
+      "SDMVSTRA": 176,
+      "SDMVPSU": 1,
+      "n": 166
+    },
+    {
+      "SDMVSTRA": 176,
+      "SDMVPSU": 2,
+      "n": 133
+    },
+    {
+      "SDMVSTRA": 177,
+      "SDMVPSU": 1,
+      "n": 273
+    },
+    {
+      "SDMVSTRA": 177,
+      "SDMVPSU": 2,
+      "n": 161
+    },
+    {
+      "SDMVSTRA": 178,
+      "SDMVPSU": 1,
+      "n": 216
+    },
+    {
+      "SDMVSTRA": 178,
+      "SDMVPSU": 2,
+      "n": 179
+    },
+    {
+      "SDMVSTRA": 179,
+      "SDMVPSU": 1,
+      "n": 248
+    },
+    {
+      "SDMVSTRA": 179,
+      "SDMVPSU": 2,
+      "n": 131
+    },
+    {
+      "SDMVSTRA": 180,
+      "SDMVPSU": 1,
+      "n": 216
+    },
+    {
+      "SDMVSTRA": 180,
+      "SDMVPSU": 2,
+      "n": 174
+    },
+    {
+      "SDMVSTRA": 181,
+      "SDMVPSU": 1,
+      "n": 216
+    },
+    {
+      "SDMVSTRA": 181,
+      "SDMVPSU": 2,
+      "n": 160
+    },
+    {
+      "SDMVSTRA": 182,
+      "SDMVPSU": 1,
+      "n": 139
+    },
+    {
+      "SDMVSTRA": 182,
+      "SDMVPSU": 2,
+      "n": 188
+    },
+    {
+      "SDMVSTRA": 183,
+      "SDMVPSU": 1,
+      "n": 140
+    },
+    {
+      "SDMVSTRA": 183,
+      "SDMVPSU": 2,
+      "n": 151
+    },
+    {
+      "SDMVSTRA": 184,
+      "SDMVPSU": 1,
+      "n": 237
+    },
+    {
+      "SDMVSTRA": 184,
+      "SDMVPSU": 2,
+      "n": 151
+    },
+    {
+      "SDMVSTRA": 185,
+      "SDMVPSU": 1,
+      "n": 175
+    },
+    {
+      "SDMVSTRA": 185,
+      "SDMVPSU": 2,
+      "n": 155
+    },
+    {
+      "SDMVSTRA": 186,
+      "SDMVPSU": 1,
+      "n": 138
+    },
+    {
+      "SDMVSTRA": 186,
+      "SDMVPSU": 2,
+      "n": 182
+    },
+    {
+      "SDMVSTRA": 187,
+      "SDMVPSU": 1,
+      "n": 99
+    },
+    {
+      "SDMVSTRA": 187,
+      "SDMVPSU": 2,
+      "n": 169
+    }
+  ]
+}

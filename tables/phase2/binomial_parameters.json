@@ -1,0 +1,19 @@
+{
+  "N": 5340,
+  "M": 683,
+  "group_n": 20,
+  "p": 0.12790262172284644,
+  "theoretical_mean": 2.558052434456929,
+  "binomial_variance": 2.230870821585378,
+  "hypergeom_variance": 2.222931779515679,
+  "finite_population_correction": 0.99644128113879,
+  "model_total_variation": 0.0009474372639831377,
+  "seeds": [
+    20261120,
+    20261121,
+    20261122
+  ],
+  "groups": 267,
+  "bit_generator": "PCG64",
+  "random_input_order": "ascending SEQN"
+}

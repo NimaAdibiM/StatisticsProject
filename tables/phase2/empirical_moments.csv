@@ -1,0 +1,2 @@
+sample_n,variable,unit,variance_unit,support_min,support_max,mean_pmf,mean_rows,second_moment_pmf,variance_pmf_n,variance_rows_n,variance_second_moment_n,sample_variance_n_minus_1,sum_scores,identity_absolute_error
+5340,PHQ-9,score,score^2,0,27,4.062734082397004,4.062734082397004,38.58183520599251,22.076026981722286,22.076026981722293,22.076026981722286,22.080161843490735,21695,0.0

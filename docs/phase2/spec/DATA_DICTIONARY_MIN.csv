@@ -1,0 +1,15 @@
+name,role,type,unit,source,notes
+SEQN,person_id,string_id,,DEMO_L,unique per person
+sample_main,cohort_flag,boolean,,phase1,main 5340
+phq9_n_valid,valid_item_count,integer,items,phase1,9 for A
+phq9,outcome_score,integer,score,DPQ_L,0..27; not clinical diagnosis
+midpoint_diff_abs_h,sleep_timing_exposure,continuous,hour,phase1,absolute shortest circular midpoint shift
+midpoint_antipodal,sensitivity_flag,boolean,,phase1,exact 12h midpoint tie
+duration_diff_clock_h,sleep_duration_exposure,continuous,hour,phase1,free minus work from clock timestamps
+WTMEC2YR,survey_weight,positive_real,person_weight,DEMO_L,not individual sample count
+SDMVSTRA,stratum,category,,DEMO_L,survey strata
+SDMVPSU,psu,category,,DEMO_L,PSU within stratum
+RIDAGEYR,age_group_source,integer,years,DEMO_L,80 represents 80+
+RIAGENDR,sex_group_source,category,,DEMO_L,1 and 2 nominal
+DPQ030,sleep_item,ordinal,,DPQ_L,sleep overlap PHQ9
+phq_no_sleep8,sensitivity_score,integer,score,phase1,0..24; no PHQ9>=10 reinterpretation

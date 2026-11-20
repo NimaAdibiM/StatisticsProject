@@ -1,0 +1,18 @@
+{
+  "status": "preflight_non_authoritative",
+  "source_csv": "StatisticsProject/data/processed/local_20261103T142809_850028Z/nhanes_prepared_adult18.csv.gz",
+  "n_adults": 8153,
+  "columns": 154,
+  "n_main": 5340,
+  "A_phq9_ge10": 683,
+  "n_bmi": 6235,
+  "n_binomial_groups_n20": 267,
+  "n_binomial_successes": 683,
+  "bmi_unweighted_mean_approx": 29.65932638332,
+  "bmi_unweighted_sample_sd_approx": 7.395826468,
+  "bmi_unweighted_skew_pandas_approx": 1.20152303899,
+  "bmi_tukey_outliers_linear_quantile": 184,
+  "phq9_main_mean_approx": 4.062734082397,
+  "n_main_bmi_overlap": 5293,
+  "note": "These anchors are only secondary QA checks. Compute independently with actual input, do not blindly write into report."
+}
