@@ -1,0 +1,16 @@
+test_changed_cohort_flag (test_input_contract.ContractTests.test_changed_cohort_flag) ... ok
+test_changed_payload_fails_closed (test_input_contract.ContractTests.test_changed_payload_fails_closed) ... ok
+test_changed_phq (test_input_contract.ContractTests.test_changed_phq) ... ok
+test_duplicate_identity (test_input_contract.ContractTests.test_duplicate_identity) ... ok
+test_invalid_weight (test_input_contract.ContractTests.test_invalid_weight) ... ok
+test_missing_column (test_input_contract.ContractTests.test_missing_column) ... ok
+test_payload_same_gzip_metadata_changed (test_input_contract.ContractTests.test_payload_same_gzip_metadata_changed) ... ok
+test_raw_file_mismatch (test_input_contract.ContractTests.test_raw_file_mismatch) ... ok
+test_reference_pass (test_input_contract.ContractTests.test_reference_pass) ... ok
+test_reference_tampering (test_input_contract.ContractTests.test_reference_tampering) ... ok
+test_truncated_input_fails_closed (test_input_contract.ContractTests.test_truncated_input_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 6.331s
+
+OK

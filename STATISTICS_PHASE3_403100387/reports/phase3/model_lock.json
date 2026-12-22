@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-15T10:35:21.855410+00:00",
+  "config_sha256": "770511d716f97e7871c9454bb9babe7d4cb8bdeacb8e6f0256a149aec3d4a753",
+  "code_sha256": "2f15eaea5883c3fb7bd7ce84bd02cf4b5635c7ef4cc6da4de7a002f8d2dcee0c",
+  "settings": {
+    "contract": "v2.0 D01-D12 | S01-S16 | 2026-12-15",
+    "design": "WR Taylor, all positive MEC, PSU nested in strata. df = represented PSU minus represented strata. Full design retained.",
+    "primary": "Y PHQ9, A Y>=10, M and D absolute hours >=1 minus <1, two-sided H0 delta=0 H1 nonzero. Joint covariance, Holm alpha .05. Marginal 95% t, KG for proportions.",
+    "conditions": "Positive weights, design support and independent strata, masked units as WR proxies, finite variance, approximate t/F. Complete-case coverage conditional. No age/sex adjustment of outcomes.",
+    "secondary": "rM-rD and rM^2-rD^2 signed; standardized by overall weighted population SD, A difference in percentage points; four groups 00,10,01,11 F(3,design df), later minus earlier Holm(6) only if p<.05.",
+    "sensitivity": "0.5 inclusive, 1 inclusive, 1 strict, 2 inclusive hours; Y8 without A; signed free minus work (antipodal excluded for signed M only); employed; PHQ-only; fixed bounds; sequential IPW",
+    "ipw": {
+      "C": 10.0,
+      "max_iter": 2000,
+      "tol": 1e-08,
+      "solver": "lbfgs",
+      "fit_intercept": true,
+      "penalty": "L2 (sklearn 1.8 default, l1_ratio=0)",
+      "normalize": "positive fit rows to mean 1 each stage and draw",
+      "p1": "6337 w; age=(published-50)/20, age^2, female, household-3, race dummies 2/3/4/6/7 vs 1, born outside & unknown, employed & unknown, sleep valid + absolute D and M in h (missing placeholder=0)",
+      "p2": "5455 w/p1; age, age^2, female, employed & unknown, Y/5",
+      "warnings": {
+        "min_p": 0.05,
+        "max_factor": 10,
+        "min_ess_retention": 0.7,
+        "max_abs_smd": 0.1
+      },
+      "handling": "No trimming. Stop on nonconvergence or degenerate full fit. Check balance, rare or unsupported categories, positivity before outcomes. Flag unstable fits. Keep replicate errors and withhold affected bootstrap intervals on any invalid fit pending review; >1% escalated."
+    },
+    "replicates": 5000,
+    "rao_wu_seed": 403100387,
+    "srs_seed": 20261215,
+    "srs_sizes": [
+      30,
+      100,
+      500,
+      1000
+    ],
+    "srs_max_relative_error": 0.05,
+    "atol": 1e-08,
+    "rtol": 1e-06,
+    "ipw_oracle_probability_atol": 5e-05,
+    "ipw_oracle_effect_atol": 0.0002,
+    "ipw_oracle_note": "Separate optimizer convergence tolerances for predicted probabilities and effects (largest scale is percentage points); analytic survey checks use strict atol and rtol above.",
+    "ipw_check_draws": [
+      1,
+      2,
+      3,
+      2000,
+      5000
+    ]
+  }
+}

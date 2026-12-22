@@ -1,0 +1,28 @@
+test_cluster_shared (test_methods.ResamplingExamples.test_cluster_shared) ... ok
+test_empty_group (test_methods.ResamplingExamples.test_empty_group) ... ok
+test_insufficient_or_invalid (test_methods.ResamplingExamples.test_insufficient_or_invalid) ... ok
+test_recomputed_sd (test_methods.ResamplingExamples.test_recomputed_sd) ... ok
+test_variance_zero (test_methods.ResamplingExamples.test_variance_zero) ... ok
+test_forced_nonconvergence (test_methods.ResponseExamples.test_forced_nonconvergence) ... ok
+test_real_missingness (test_methods.ResponseExamples.test_real_missingness) ... ok
+test_refit_zero_weight_and_perturb (test_methods.ResponseExamples.test_refit_zero_weight_and_perturb) ... ok
+test_support_balance (test_methods.ResponseExamples.test_support_balance) ... ok
+test_bad_weight (test_methods.SurveyExamples.test_bad_weight) ... ok
+test_covariance_and_contrast (test_methods.SurveyExamples.test_covariance_and_contrast) ... ok
+test_dependent_correlations_and_R2 (test_methods.SurveyExamples.test_dependent_correlations_and_R2) ... ok
+test_domain_zero_psu (test_methods.SurveyExamples.test_domain_zero_psu) ... ok
+test_empty_and_zero (test_methods.SurveyExamples.test_empty_and_zero) ... ok
+test_holm_ties (test_methods.SurveyExamples.test_holm_ties) ... ok
+test_kg_boundaries (test_methods.SurveyExamples.test_kg_boundaries) ... ok
+test_kg_reference_cap_after_df (test_methods.SurveyExamples.test_kg_reference_cap_after_df) ... ok
+test_scale_equal (test_methods.SurveyExamples.test_scale_equal) ... ok
+test_sd_uncertainty (test_methods.SurveyExamples.test_sd_uncertainty) ... ok
+test_singleton (test_methods.SurveyExamples.test_singleton) ... ok
+test_singular (test_methods.SurveyExamples.test_singular) ... ok
+test_t_sign_df (test_methods.SurveyExamples.test_t_sign_df) ... ok
+test_zero_correlation_variance (test_methods.SurveyExamples.test_zero_correlation_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.953s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "purpose": "diagnostic reconstruction only; omitted job_unknown in p2 for pilot discrepancy investigation. No effect calculations.",
+  "pilot_p2_range": [
+    0.78423,
+    0.99556
+  ],
+  "reconstruction_p2_range": [
+    0.7842339528014599,
+    0.9955598931371903
+  ],
+  "reconstruction_max_factor": 2.5326625439450257,
+  "reconstruction_kish": 3480.471349858486,
+  "model_used_for_analysis": "frozen.json with job_unknown in BOTH stages; pilot code unavailable for definitive attribution"
+}

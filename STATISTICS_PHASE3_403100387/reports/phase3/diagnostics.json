@@ -1,0 +1,31 @@
+{
+  "iter1": 138,
+  "iter2": 35,
+  "p1_min": 0.3369927006364333,
+  "p1_max": 0.9668642419234948,
+  "p2_min": 0.3386085263513972,
+  "p2_max": 0.9954551681108659,
+  "max_factor": 2.52406455717093,
+  "ess": 3480.2626716469413,
+  "retention": 0.9924673991771683,
+  "ess_main": 3506.6770702315725,
+  "ess_phq": 3580.5158430531196,
+  "ess_stage1": 3539.4811617303044,
+  "min_p": 0.3369927006364333,
+  "max_abs_smd": 0.01340050073281215,
+  "zero_or_one_predictions": 0,
+  "lost_categories": [
+    "job_unknown"
+  ],
+  "phq_none": 818,
+  "phq_partial": 64,
+  "missing_PHQ_weight_share": 0.13613068563566574,
+  "missing_sleep_weight_share": 0.01831740896123821,
+  "missing_sleep_A": 40.0,
+  "eligibility": "unknown; no inference of universal eligibility from DPQ row",
+  "support_note": "OCD150 unknown is a single adult; sparse cells cannot establish MAR or positivity.",
+  "config_sha256": "770511d716f97e7871c9454bb9babe7d4cb8bdeacb8e6f0256a149aec3d4a753",
+  "assessed": "2026-12-15T10:35:21.949020+00:00",
+  "alerts": [],
+  "status": "REVIEW"
+}

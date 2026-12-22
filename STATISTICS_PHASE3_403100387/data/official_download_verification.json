@@ -1,0 +1,47 @@
+[
+  {
+    "file": "DEMO_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt",
+    "accessed_utc": "2026-11-03T08:08:52.953771+00:00",
+    "http_bytes": 2582160,
+    "official_sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+    "local_sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+    "header_ok": true
+  },
+  {
+    "file": "SLQ_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt",
+    "accessed_utc": "2026-11-03T08:08:52.985791+00:00",
+    "http_bytes": 375840,
+    "official_sha256": "918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741",
+    "local_sha256": "918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741",
+    "header_ok": true
+  },
+  {
+    "file": "DPQ_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt",
+    "accessed_utc": "2026-11-03T08:08:53.034656+00:00",
+    "http_bytes": 560000,
+    "official_sha256": "25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b",
+    "local_sha256": "25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b",
+    "header_ok": true
+  },
+  {
+    "file": "OCQ_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/OCQ_L.xpt",
+    "accessed_utc": "2026-11-03T08:08:53.051214+00:00",
+    "http_bytes": 409680,
+    "official_sha256": "1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4",
+    "local_sha256": "1d736ddfaa937d25f90cc86e7784da38aa0030a54546210bb4d8a28ff9ff9de4",
+    "header_ok": true
+  },
+  {
+    "file": "BMX_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt",
+    "accessed_utc": "2026-11-03T08:08:53.109893+00:00",
+    "http_bytes": 1563200,
+    "official_sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+    "local_sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+    "header_ok": true
+  }
+]

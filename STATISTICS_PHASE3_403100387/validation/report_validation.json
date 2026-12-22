@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "pages": 12,
+  "values_recomputed_and_found_in_pdf": 358,
+  "values_per_page": {
+    "1": 5,
+    "3": 34,
+    "4": 24,
+    "5": 46,
+    "6": 28,
+    "7": 50,
+    "8": 19,
+    "9": 67,
+    "10": 41,
+    "11": 16,
+    "12": 28
+  },
+  "fixed_result_claims_checked": true,
+  "plot_pair_inputs_unique": true,
+  "paired_features": 33,
+  "source_manifest_files_verified": 48,
+  "sha256_pdf": "ee35912dce969a59d31111b56aa25324b67dfdeb1d10c129126f9058e1ea2a24",
+  "limitation": "Checks rounded numbers against frozen aggregate results, not a new execution of the scientific analysis."
+}

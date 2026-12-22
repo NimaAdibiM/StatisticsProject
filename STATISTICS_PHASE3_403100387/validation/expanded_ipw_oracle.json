@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "newton_refits": 5000,
+  "base_fit_checked": true,
+  "blocks": 10043,
+  "numbers": 152104,
+  "effect_values_checked": 65013,
+  "probability_min_values_checked": 10000,
+  "max_absolute_effect_error": 1.9050325010816493e-06,
+  "max_absolute_min_probability_error": 1.553693690009572e-05,
+  "failures": [],
+  "seconds": 54.89
+}

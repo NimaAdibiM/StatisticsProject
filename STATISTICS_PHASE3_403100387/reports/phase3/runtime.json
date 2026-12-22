@@ -1,0 +1,27 @@
+[
+  {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libscipy_openblas",
+    "version": "0.3.30",
+    "threading_layer": "pthreads",
+    "architecture": "SkylakeX"
+  },
+  {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libscipy_openblas",
+    "version": "0.3.30",
+    "threading_layer": "pthreads",
+    "architecture": "SkylakeX"
+  },
+  {
+    "user_api": "openmp",
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "prefix": "libgomp",
+    "version": null
+  }
+]

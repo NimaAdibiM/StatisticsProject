@@ -1,0 +1,39 @@
+{
+  "run_id": "20261222T152002Z_064510d2",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "workers": 5,
+  "status": "PASS",
+  "r_survey": "NOT_RUN",
+  "rscript_detected": false,
+  "windows_native": "NOT_RUN",
+  "report": "separate candidate; review required",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "srs_seed": 20261215,
+  "rao_wu_seed": 403100387,
+  "replicates": 5000,
+  "ipw_lock": "2026-12-22T15:20:07.814525+00:00",
+  "ipw_config": "770511d716f97e7871c9454bb9babe7d4cb8bdeacb8e6f0256a149aec3d4a753",
+  "ipw_support": "REVIEW",
+  "ipw_interpretation": "diagnostic only",
+  "outcome_start": "2026-12-22T15:20:09.459817+00:00",
+  "unchanged": true,
+  "reference": {
+    "blocks": 717,
+    "numbers": 158840,
+    "status": "PASS",
+    "source": "5 XPT joined with unique keys; complex-step PSU perturbations, F KG, closed testing, independent Newton",
+    "r_survey": "NOT_RUN"
+  },
+  "unit_tests": 34,
+  "seconds": 35.427,
+  "finished_utc": "2026-12-22T15:20:38.292337+00:00"
+}

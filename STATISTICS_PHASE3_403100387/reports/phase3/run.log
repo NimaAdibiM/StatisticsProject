@@ -1,0 +1,18 @@
+2026-12-15T10:35:11.644227+00:00 Begin isolated run 20261215T103511Z_c09ec392
+2026-12-15T10:35:21.506249+00:00 Gate 0: SHA, 5 XPT, master, identity, phase 2 and 11 input tests passed
+2026-12-15T10:35:21.949405+00:00 IPW locked and checked. Support review: ['job_unknown']; alerts []
+2026-12-15T10:35:25.955975+00:00 23 method tests passed; primary outcome calculation starts
+2026-12-15T10:35:28.639999+00:00 Taylor, KG, tests, four groups and SRS done
+2026-12-15T10:35:33.230458+00:00 Rao-Wu MEC finished. Starting 5000 paired refits, workers=5
+2026-12-15T10:35:39.950293+00:00 Refits 500/5000
+2026-12-15T10:35:44.863600+00:00 Refits 1000/5000
+2026-12-15T10:35:50.007807+00:00 Refits 1500/5000
+2026-12-15T10:35:54.738240+00:00 Refits 2000/5000
+2026-12-15T10:36:01.284359+00:00 Refits 2500/5000
+2026-12-15T10:36:03.793952+00:00 Refits 3000/5000
+2026-12-15T10:36:09.505010+00:00 Refits 3500/5000
+2026-12-15T10:36:14.789262+00:00 Refits 4000/5000
+2026-12-15T10:36:21.394572+00:00 Refits 4500/5000
+2026-12-15T10:36:28.139008+00:00 Refits 5000/5000
+2026-12-15T10:36:28.622351+00:00 Independent reconstruction and numerical comparison from XPT
+2026-12-15T10:36:34.223967+00:00 Computation complete. IPW support warning retained. Report review is separate.

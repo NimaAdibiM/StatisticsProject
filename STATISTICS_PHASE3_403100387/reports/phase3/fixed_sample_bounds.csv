@@ -1,0 +1,3 @@
+parameter,n,observed,lower,upper,interval
+mu,6337,5455,3.491269686249909,7.166798198412884,"hypothetical fixed-sample bound, not a CI"
+pA,6337,5455,0.10916685843929788,0.24529754407496362,"hypothetical fixed-sample bound, not a CI"

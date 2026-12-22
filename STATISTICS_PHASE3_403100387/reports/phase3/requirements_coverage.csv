@@ -1,0 +1,13 @@
+ID,Document_page,Official_task,Code,Numeric,Figure,Report,Limit,Computation
+R01,11,Common 1 parameter/estimator,src/phase3/survey.py,estimates.csv | unweighted_descriptive.csv | parameters_FA.csv,figures/main.png,"reports/phase3.pdf pp. 2, 4",Complete-case domain,PASS
+R02,11,Common 2 sampling distribution and SE,src/phase3/resampling.py,srs.csv | srs_draws.csv,figures/srs.png,reports/phase3.pdf pp. 3,Teaching population only,PASS
+R03,11,Common 3 confidence interval one mean or proportion,src/phase3/survey.py,estimates.csv,figures/main.png,reports/phase3.pdf pp. 4,KG with design variance and df,PASS
+R04,11,Common 4 two groups,src/phase3/survey.py,estimates.csv | joint_covariance.csv | tests.csv,figures/main.png,reports/phase3.pdf pp. 5,Marginal intervals,PASS
+R05,11,Common 5 two hypothesis tests,src/phase3/survey.py,tests.csv,figures/main.png,reports/phase3.pdf pp. 5,"Two tests, Holm, two-sided",PASS
+R06,11,Common 6 p value interpretation,src/phase3/survey.py,tests.csv | pairwise.csv,figures/groups.png,"reports/phase3.pdf pp. 5, 7",Interpretation requires report review,PASS
+R07,11,Common 7 bootstrap and analytical CI,src/phase3/resampling.py | src/phase3/response.py,bootstrap.csv | bootstrap_covariance.csv | psu_draws.csv | ipw_sensitivity.csv,figures/bootstrap.png,reports/phase3.pdf pp. 8–9,15 df; IPW ranges diagnostic only,PASS
+R08,11,Common 8 ANOVA if suitable,src/phase3/survey.py,groups.csv | omnibus.csv,figures/diagnostics.png | figures/groups.png,reports/phase3.pdf pp. 6–7,Classical and Welch for teaching,PASS
+R09,11,Common 9 effect magnitude practical importance,src/phase3/survey.py,estimates.csv | tests.csv,figures/effects.png,"reports/phase3.pdf pp. 5, 12",No clinical threshold,PASS
+R10,11,Route A 1 weighted population estimates and CIs,src/phase3/survey.py | src/phase3/response.py,estimates.csv | balance.csv | ipw_sensitivity.csv | sensitivity.csv | fixed_sample_bounds.csv,figures/balance_paired.png | figures/thresholds.png,"reports/phase3.pdf pp. 4, 10–11",Official MEC valid for domain; IPW support REVIEW,PASS
+R11,11,Route A 2 meaningful comparison of two groups,src/phase3/survey.py,estimates.csv | tests.csv,figures/main.png,reports/phase3.pdf pp. 5,"Disjoint groups, dependent estimators",PASS
+R12,11-12,Route A 3 overall and location of multigroup differences,src/phase3/survey.py,omnibus.csv | groups.csv | group_covariance.csv | pairwise.csv,figures/groups.png,reports/phase3.pdf pp. 6–7,Secondary Holm family,PASS

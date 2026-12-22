@@ -1,0 +1,13 @@
+ID,Document_page,Official_task,Approved_decisions,Expected_implementation,Acceptance_evidence_to_produce,Current_status
+R01,11,Common 1 parameter/estimator,D01 D02,Four population/domain quantities and sample weight ratio estimators,Table definition estimators and point values independently reproduced,NOT_RUN
+R02,11,Common 2 sampling distribution and SE,D05,SRS repeated 5000 times for each of four sizes with FPC mean and proportion,Replicate summary four estimates theoretical empirical SE plot and MC tolerance check,NOT_RUN
+R03,11,Common 3 confidence interval one mean or proportion,D04,Taylor t for mean and CDC Korn-Graubard for pA,Point SE CI df effective n and frequentist interpretation independent oracle,NOT_RUN
+R04,11,Common 4 two groups,D02 D04,Two disjoint-domain mean contrast CIs using joint survey covariance,Group means covariance contrast SE CI and independence vs paired explanation,NOT_RUN
+R05,11,Common 5 two hypothesis tests,D03 D04,Two fixed two-sided Wald t tests alpha .05 family Holm,Predeclared H0 H1 assumptions raw and adjusted p independent check,NOT_RUN
+R06,11,Common 6 p value interpretation,D03,Contextual raw and adjusted p value and non-rejection caveat,Tables and report discussion with no ranking via p and no false posterior,NOT_RUN
+R07,11,Common 7 bootstrap and analytical CI,D06 D10 D12,5000 joint Rao-Wu replicates with delta comparison for r and R2 differences and refit sensitivity,Replicate selection invariants seed valid counts bootstrap SE t and percentile CI Taylor comparison,NOT_RUN
+R08,11,Common 8 ANOVA if suitable,D07 D11,Four groups classical ANOVA and Welch diagnostics plus primary survey Wald F,Group and residual plots variance diagnostics design F rank df reference validation,NOT_RUN
+R09,11,Common 9 effect magnitude practical importance,D08 D12,PHQ mean contrasts common-SD standardized contrast and percentage point screening contrast,Effect CI with joint covariance/replicates units and meaningful interpretation without invented clinical cutoffs,NOT_RUN
+R10,11,Route A 1 weighted population estimates and CIs,D01 D04 D10,Full survey design weighted estimate and CI plus response-weight sensitivity,Input domain check Taylor/KG reference diagnostic balance positivity ESS and honest limitations,NOT_RUN
+R11,11,Route A 2 meaningful comparison of two groups,D02 D03 D04 D08 D12,Two exposure based group comparisons tests contrasts estimates and effect CIs,Same defensible main analysis contrast table and practical interpretation,NOT_RUN
+R12,11-12,Route A 3 overall and location of multigroup differences,D07 D11,Four group Wald F then six pairwise Holm if omnibus rejection,Omnibus outcome pairwise if indicated effect CI and explanation of difference overall vs location,NOT_RUN
